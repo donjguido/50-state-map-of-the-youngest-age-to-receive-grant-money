@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How young can you get a grant?</title>
+<title>Improve grantmaking in your state</title>
 <meta name="claude:search" content="A 50-state legal map of how young a person can receive and control grant or prize money for their own project in the United States. Pick a state on a colour-coded tile map to see its rules, sources and suggested law changes, compare states in bar charts and a ranking, and draft a letter to a state legislator. Also called a youth grant eligibility map or minors’ contract capacity atlas.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
@@ -63,23 +63,24 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .hv{display:inline-block;padding:1px 7px;border-radius:9px;font-size:12px;font-weight:700;background:var(--bg3)}.hv.y{background:var(--acc);color:#fff}.t .vk{position:absolute;top:2px;inset-inline-end:4px;font-size:10px}.t{position:relative}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:18px 0 6px;padding:16px 18px;border-radius:12px;background:var(--bg2);border:2px solid var(--acc)}.cta p{margin:0;flex:1 1 260px;font-weight:500}.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:8px;background:var(--acc);color:#0b1433;font-weight:700;text-decoration:none}.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--acc)}.contact{margin:8px 0 0;padding:10px 12px;border-radius:8px;background:var(--bg3);font-size:14px}.contact p{margin:3px 0}.cmp{display:flex;gap:8px;align-items:flex-start;margin:10px 0}
+.ctab{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 6px}.mt{display:inline-flex;gap:0;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;overflow:hidden}.mt button{min-height:40px;padding:8px 14px;border:0;background:transparent;color:var(--mut);font:700 14px "Red Hat Text",system-ui,sans-serif;cursor:pointer}.mt button[aria-pressed=true]{background:var(--acc);color:#0b1433}footer{margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:18px 0 6px;padding:16px 18px;border-radius:12px;background:var(--bg2);border:2px solid var(--acc)}.cta p{margin:0;flex:1 1 260px;font-weight:500}.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:8px;background:var(--acc);color:#0b1433;font-weight:700;text-decoration:none}.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--acc)}.contact{margin:8px 0 0;padding:10px 12px;border-radius:8px;background:var(--bg3);font-size:14px}.contact p{margin:3px 0}.cmp{display:flex;gap:8px;align-items:flex-start;margin:10px 0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body><main>
-<h1>Any child can be paid a grant through a parent. Only some states let a teenager sign for it.</h1>
-<p class="lede">No US state sets a minimum age for receiving grant money. What differs is how young someone can hold the money and sign an agreement that binds them. This map shows that age for all 50 states and DC, the laws behind it, and the changes that would lower it.</p>
-<div class="cta" role="region" aria-label="Write to your legislator"><p><b>Improve grantmaking in your state.</b> In most states a teenager can’t sign a grant agreement for their own project, so funders turn them away. A short letter to your legislator can change that. Across all states, the change could unlock up to about <b id="ctahi">$85,000,000</b> a year for young people’s projects (<a href="#unlock">central estimate about <span id="ctac">$5,300,000</span></a>).</p><a class="btn" href="#letter">Write to Your Legislator</a><a class="btn alt" href="#review">Help verify a state</a></div>
+<h1>Improve grantmaking in your state.</h1>
+<p class="lede">In most states a teenager can’t sign a grant agreement for their own project, so funders turn them away. A short letter to your legislator can change that. Across all states, the change could unlock up to about <b id="ctahi">$85,000,000</b> a year for young people’s projects (<a href="#unlock">central estimate about <span id="ctac">$5,300,000</span></a>).</p>
+<div class="ctab" role="region" aria-label="Take part"><a class="btn" href="#letter">Write to Your Legislator</a><a class="btn alt" href="#review">Help verify a state</a></div>
 <nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#unlock">What it could unlock</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
 <div class="figs" id="figs"></div>
 
 <section id="map" style="border:0;padding-top:10px">
 <div class="hero">
 <div>
-<h2>Youngest age to sign a grant agreement they can’t undo</h2>
+<h2 id="maph">Youngest age to sign a grant agreement they can’t undo</h2>
+<div class="mt" role="group" aria-label="What the map shows"><button type="button" id="vage" aria-pressed="true">Youngest age</button><button type="button" id="vmon" aria-pressed="false">Money it could unlock</button></div>
 <div class="map" id="tiles" role="group" aria-label="Tile map of US states"></div>
 <div class="legend" id="legend"></div>
-<p class="note">Through a parent or a UTMA custodian, every state allows any age. Tap a state for its profile.</p>
+<p class="note" id="mapnote">Through a parent or a UTMA custodian, every state allows any age. Tap a state for its profile.</p>
 </div>
 <div class="panel" id="profile" aria-live="polite">
 <div class="pick"><label for="sel" class="note">State</label><select id="sel"></select></div>
@@ -167,6 +168,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <p><a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=legal-review.md">Send a correction</a> with the statute or case, its pinpoint and a link to the page you read, or <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money">edit the state’s file on GitHub</a>.</p>
 <p>If you’ve checked a state and it’s right, use the “Confirm it on GitHub” link on that state to leave a message there. Once the confirmation is read, the state gets a “Verified by a human” mark, with your name only if you say it may appear.</p>
 </section>
+<footer class="note">Code and data released under the <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/blob/main/LICENSE">MIT License</a>.</footer>
 </main>
 <script>
 {
@@ -190,11 +192,20 @@ function figs(){
   const f=[[D.length,'states and DC mapped'],[n('Any age')+n('14')+n('16')+n('17'),'let someone under 18 sign a binding agreement by some route'],[n('Any age'),'have a route at any age, by court order or business statute'],[n('18'),'offer no route below 18'],[D.filter(d=>isV(d.a)).length,'verified by a human so far']];
   document.getElementById('figs').innerHTML=f.map(([v,l])=>`<div class="fig"><b>${v}</b><span>${esc(l)}</span></div>`).join('');
 }
+let VIEW='age';
+const MB=[[0,25000,'Under $25,000','#24405f','#eef1ff'],[25000,50000,'$25,000 to $50,000','#2d6a8a','#eef1ff'],[50000,100000,'$50,000 to $100,000','#3a96b0','#0b1433'],[100000,250000,'$100,000 to $250,000','#63c5cf','#0b1433'],[250000,1e12,'$250,000 or more','#b4f0ef','#0b1433']];
+const mbin=v=>MB.find(b=>v>=b[0]&&v<b[1])||MB[0];
+const short=n=>{const p=Math.pow(10,Math.max(0,Math.floor(Math.log10(n))-1)),r=Math.round(n/p)*p;return r>=1e6?'$'+(r/1e6)+'M':'$'+(r/1000)+'K'};
 function tiles(){
-  const g=document.getElementById('tiles');
-  g.innerHTML=D.map(d=>{const [c,r]=POS[d.a];return `<button type="button" class="t${d.bind==='Any age'?' blue':''}" data-a="${d.a}" style="grid-column:${c+1};grid-row:${r+1};background:${COL[d.bind]}" title="${esc(d.s)}: ${esc(d.bind)}${isV(d.a)?', verified by a human':''}" aria-label="${esc(d.s)}, ${esc(d.bind)}${isV(d.a)?', verified by a human':''}">${isV(d.a)?'<span class="vk" aria-hidden="true">✓</span>':''}${d.a}<small>${d.bind==='Any age'?'any':esc(d.bind)}</small></button>`}).join('');
+  const g=document.getElementById('tiles'),m=VIEW==='money';
+  g.innerHTML=D.map(d=>{const [c,r]=POS[d.a];const u=U.states[d.a],v=u?u.central:0,b=mbin(v);
+    const bg=m?b[3]:COL[d.bind],fg=m?`;color:${b[4]}`:'',lab=m?(u?short(v):'n/a'):(d.bind==='Any age'?'any':esc(d.bind)),desc=m?(u?money(v)+' a year':'no estimate'):esc(d.bind);
+    return `<button type="button" class="t${!m&&d.bind==='Any age'?' blue':''}" data-a="${d.a}" style="grid-column:${c+1};grid-row:${r+1};background:${bg}${fg}" title="${esc(d.s)}: ${desc}${isV(d.a)?', verified by a human':''}" aria-label="${esc(d.s)}, ${desc}${isV(d.a)?', verified by a human':''}">${isV(d.a)?'<span class="vk" aria-hidden="true">✓</span>':''}${d.a}<small>${lab}</small></button>`}).join('');
   g.onclick=e=>{const b=e.target.closest('.t');if(b)show(b.dataset.a,true)};
-  document.getElementById('legend').innerHTML=ORDER.map(k=>`<span><i style="background:${COL[k]}"></i>${k==='Any age'?'Any age (court or statute)':k} · ${D.filter(d=>d.bind===k).length}</span>`).join('');
+  document.getElementById('legend').innerHTML=m?MB.map(b=>`<span><i style="background:${b[3]}"></i>${b[2]} · ${D.filter(d=>U.states[d.a]&&mbin(U.states[d.a].central)===b).length}</span>`).join(''):ORDER.map(k=>`<span><i style="background:${COL[k]}"></i>${k==='Any age'?'Any age (court or statute)':k} · ${D.filter(d=>d.bind===k).length}</span>`).join('');
+  document.getElementById('maph').textContent=m?'Money a year the change could unlock for young people, central estimate':'Youngest age to sign a grant agreement they can’t undo';
+  document.getElementById('mapnote').innerHTML=m?'Rough estimates, not forecasts. <a href="#unlock">How they are worked out</a>. Tap a state for its profile.':'Through a parent or a UTMA custodian, every state allows any age. Tap a state for its profile.';
+  for(const [id,v] of [['vage','age'],['vmon','money']])document.getElementById(id).setAttribute('aria-pressed',String(VIEW===v));
 }
 function field(t,o,extra){return `<h3>${esc(t)} ${badge(o.confidence)}</h3>${extra?`<p style="margin:2px 0;font-weight:700">${esc(extra)}</p>`:''}<p style="margin:2px 0">${esc(o.note)}</p><p class="src">${esc(o.cite)} · ${link(o.url,'read the statute')}</p>`}
 function show(a,scroll){
@@ -202,7 +213,7 @@ function show(a,scroll){
   document.querySelectorAll('.t').forEach(t=>t.classList.toggle('sel',t.dataset.a===a));
   const exc=d.EXC.length?`<h3>Contracts a minor can’t undo</h3><ul>${d.EXC.map(e=>`<li>${esc(e.what)} ${badge(e.confidence)}<br><span class="src">${esc(e.cite)} · ${link(e.url,'source')}</span></li>`).join('')}</ul>`:'';
   const amd=d.AMD.length?`<h3>Laws that could be changed</h3><ul>${d.AMD.map(x=>`<li>${esc(x.p)}<br><span class="src">${esc(x.cite)} · ${link(x.url,'current text')}</span></li>`).join('')}</ul>`:'';
-  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p>${U.states[d.a]?`<p class="note" style="margin:4px 0">${esc(uline(d.a))}. <a href="#unlock">How this is estimated</a></p>`:''}<p style="margin:6px 0">${vline(d)}</p>
+  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p>${U.states[d.a]?`<p class="note" style="margin:4px 0">Rough estimate of extra project funding a year if the law changed: <b style="color:var(--ink)">${money(U.states[d.a].central)}</b> (range ${money(U.states[d.a].low)} to ${money(U.states[d.a].high)}). <a href="#unlock">How this is estimated</a></p>`:''}<p style="margin:6px 0">${vline(d)}</p>
   <dl class="kv"><dt>Through a parent or custodian</dt><dd>Any age</dd><dt>Signs a binding agreement</dt><dd>${esc(d.bind)}</dd><dt>Own bank account</dt><dd>${esc(d.bank)}</dd><dt>UTMA money handed over at</dt><dd>${esc(d.utma)}</dd><dt>Nonprofit director</dt><dd>${esc(d.npd)}</dd><dt>Nonprofit incorporator</dt><dd>${esc(d.npi)}</dd><dt>Age of majority</dt><dd>${esc(d.aom)}</dd></dl>
   <p style="margin:6px 0"><b>How:</b> ${esc(d.route)}</p><p class="note">${esc(d.view)}</p>
   <details><summary>Laws and sources</summary>${field('Age of majority',d.AOM)}${field('Contracts',d.CON)}${exc}${field('Bank accounts',d.BANK)}${field('UTMA custodianship',d.UTMA)}${field('Emancipation',d.EMA,d.EMA.statute?(d.EMA.min!=null?'From age '+d.EMA.min:'No age floor stated'):'No statute found')}${field('Nonprofit boards',d.NP)}${d.notes?`<h3>Also notable</h3><p>${esc(d.notes)}</p>`:''}</details>
@@ -322,7 +333,7 @@ Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>
   V=v&&v.states?v:{states:{}};D=d;D.forEach(x=>BY[x.a]=x);
   const opts=[...D].sort((a,b)=>a.s.localeCompare(b.s)).map(x=>`<option value="${x.a}">${esc(x.s)}</option>`).join('');
   document.getElementById('sel').innerHTML=opts;document.getElementById('lsel').innerHTML=opts;
-  figs();tiles();charts();rank();fed(f);
+  figs();tiles();charts();rank();fed(f);const reSel=()=>{const a=document.getElementById('sel').value;document.querySelectorAll('.t').forEach(t=>t.classList.toggle('sel',t.dataset.a===a))};document.getElementById('vage').onclick=()=>{VIEW='age';tiles();reSel()};document.getElementById('vmon').onclick=()=>{VIEW='money';tiles();reSel()};
   const h=location.hash.slice(1).toUpperCase();show(BY[h]?h:'CA');
   document.getElementById('sel').onchange=e=>show(e.target.value);
   document.getElementById('lsel').value='CA';asks();fillTo();
