@@ -6,7 +6,7 @@ A 50-state map (plus DC) of the youngest age at which a young person can sign a 
 
 - **Interactive map and picker:** pick a state to see its age of majority, its routes to a binding agreement, its bank-account rule, UTMA hand-over age, nonprofit director rules and a link to each statute read.
 - **Charts:** how many states allow a binding agreement at each age, and which conditions they attach.
-- **Letter generator:** a draft letter to a state legislator asking for a specific, one-line statutory change.
+- **Letter generator:** a draft letter to a state legislator asking for a specific, one-line statutory change. It starts out addressed to the chair of the committee that handles contract law in each chamber, with their official contact details (`docs/legislators.json`, read from legislature sites on December 13, 2026; many chairs change in January 2027), and can add how many other states already do what the letter asks.
 - **Federal overlays:** the [kiddie tax](https://www.irs.gov/taxtopics/tc553), the [private-foundation rules on grants to individuals](https://www.law.cornell.edu/uscode/text/26/4945) and [COPPA](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312) for under-13s.
 
 The headline: a young person can sign a binding grant agreement at any age in 7 states, from 14 with court approval in California, at 16 in 24 states, at 17 in Wyoming and only at 18 in the other 18. Idaho, Montana, North Dakota, Oklahoma and South Dakota could make youth grant agreements binding with a one-line statute.
@@ -37,7 +37,7 @@ Each state shows a “Verified by a human” mark once a person has checked its 
 
 | Path | What it is |
 |---|---|
-| `docs/` | The map page (`index.html`), the data it reads, and `verified.json`, which records which states a person has confirmed. Static: no build step, no server code. |
+| `docs/` | The map page (`index.html`), the data it reads, `verified.json`, which records which states a person has confirmed, and `legislators.json`, the committee chairs and their official contact details. Static: no build step, no server code. |
 | `research/` | One JSON file per jurisdiction with the statute text summarized, citations, links and a confidence rating, plus `SPEC.md`, the research brief each file follows. |
 | `build/derive.py` | Turns `research/*.json` into `build/rows.json`: the youngest binding age, routes and the welcome score. |
 | `build/xlsx.py` | Builds the workbook from `rows.json`, `federal.json` and `method.txt`. Needs `openpyxl`. |

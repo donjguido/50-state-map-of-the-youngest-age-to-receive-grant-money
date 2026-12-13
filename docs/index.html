@@ -63,11 +63,13 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .hv{display:inline-block;padding:1px 7px;border-radius:9px;font-size:12px;font-weight:700;background:var(--bg3)}.hv.y{background:var(--acc);color:#fff}.t .vk{position:absolute;top:2px;inset-inline-end:4px;font-size:10px}.t{position:relative}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:18px 0 6px;padding:16px 18px;border-radius:12px;background:var(--bg2);border:2px solid var(--acc)}.cta p{margin:0;flex:1 1 260px;font-weight:500}.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:8px;background:var(--acc);color:#0b1433;font-weight:700;text-decoration:none}.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--acc)}.contact{margin:8px 0 0;padding:10px 12px;border-radius:8px;background:var(--bg3);font-size:14px}.contact p{margin:3px 0}.cmp{display:flex;gap:8px;align-items:flex-start;margin:10px 0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body><main>
 <h1>Any child can be paid a grant through a parent. Only some states let a teenager sign for it.</h1>
 <p class="lede">No US state sets a minimum age for receiving grant money. What differs is how young someone can hold the money and sign an agreement that binds them. This map shows that age for all 50 states and DC, the laws behind it, and the changes that would lower it.</p>
+<div class="cta" role="region" aria-label="Help check this map"><p><b>Know state law?</b> This map was built quickly from statute text and needs lawyers, law students and law librarians to check it.</p><a class="btn" href="#review">Help verify a state</a><a class="btn alt" href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=confirm-state.md">Confirm a state on GitHub</a></div>
 <nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
 <div class="figs" id="figs"></div>
 
@@ -102,20 +104,23 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 
 <section id="letter">
 <h2>Draft a letter to your state legislator</h2>
-<p>Pick a state and the asks, fill in your details, and copy the letter. Nothing is sent from this page. To find who represents you, use <a href="https://pluralpolicy.com/find-your-legislator/">Plural’s legislator finder</a>.</p>
+<p>Pick a state and the asks, fill in your details, and copy the letter. Nothing is sent from this page. The letter starts out addressed to the chair of the committee that handles contract law in that state. A letter to your own legislator usually carries more weight: to find who represents you, use <a href="https://pluralpolicy.com/find-your-legislator/">Plural’s legislator finder</a>.</p>
 <div class="two">
 <div>
 <div class="fields">
 <label>State<select id="lsel"></select></label>
+<label>Write to<select id="lto"></select></label>
 <label>Legislator’s title and name<input id="lname" placeholder="Representative Jane Doe"></label>
+<div class="contact" id="lcontact" aria-live="polite"></div>
 <label>Your name<input id="lme" placeholder="Your name"></label>
 <label>Your town or city<input id="lcity" placeholder="Your town"></label>
 <label>You are writing as<select id="lrole"><option value="resident">a resident</option><option value="parent">a parent</option><option value="teacher">a teacher or coach</option><option value="student">a student</option><option value="funder">someone who funds young people’s projects</option></select></label>
 </div>
+<label class="cmp"><input type="checkbox" id="lcmp"><span>Add how many other states already do what I’m asking, with examples</span></label>
 <div class="checks" id="asks"></div>
 </div>
 <div><textarea id="ltext" aria-label="Letter text"></textarea>
-<div class="pick" style="margin-top:10px"><button id="copy" type="button">Copy letter</button><span id="copied" class="note"></span></div></div>
+<div class="pick" style="margin-top:10px"><button id="copy" type="button">Copy letter</button><a class="btn alt" id="lmail" hidden>Open in email</a><span id="copied" class="note"></span></div></div>
 </div>
 </section>
 
@@ -155,7 +160,9 @@ const badge=c=>c?`<span class="badge ${esc(c)}">${esc(c)}</span>`:'';
 const POS={AK:[0,0],ME:[11,0],VT:[10,1],NH:[11,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],IL:[6,2],WI:[7,2],MI:[8,2],NY:[9,2],RI:[10,2],MA:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IN:[6,3],OH:[7,3],PA:[8,3],NJ:[9,3],CT:[10,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
 const COL={'Any age':'var(--c0)','14':'var(--c14)','16':'var(--c16)','17':'var(--c17)','18':'var(--c18)'};
 const ORDER=['Any age','14','16','17','18'];
-let D=[],BY={},cur='CA',V={states:{}};
+let D=[],BY={},cur='CA',V={states:{}},L={states:{}};
+const POP=['CA','TX','FL','NY','PA','IL','OH','GA','NC','MI','NJ','VA','WA','AZ','TN','MA','IN','MD','MO','WI','CO','MN','SC','AL','LA','KY','OR','OK','CT','UT','IA','NV','AR','MS','KS','NM','NE','ID','WV','HI','NH','ME','MT','RI','DE','SD','ND','AK','VT','WY'];
+const plainList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 const REPO='https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money';
 const isV=a=>!!(V.states[a]&&V.states[a].verified===true);
 function confirmLink(d){return `${REPO}/issues/new?template=confirm-state.md&title=${encodeURIComponent('[Confirm] '+d.s)}`}
@@ -182,7 +189,7 @@ function show(a,scroll){
   <p style="margin:6px 0"><b>How:</b> ${esc(d.route)}</p><p class="note">${esc(d.view)}</p>
   <details><summary>Laws and sources</summary>${field('Age of majority',d.AOM)}${field('Contracts',d.CON)}${exc}${field('Bank accounts',d.BANK)}${field('UTMA custodianship',d.UTMA)}${field('Emancipation',d.EMA,d.EMA.statute?(d.EMA.min!=null?'From age '+d.EMA.min:'No age floor stated'):'No statute found')}${field('Nonprofit boards',d.NP)}${d.notes?`<h3>Also notable</h3><p>${esc(d.notes)}</p>`:''}</details>
   <details><summary>Suggested law changes</summary>${amd}<p><a href="#letter" data-l="${a}" id="tolet">Draft a letter for ${esc(d.s)}</a></p></details>`;
-  document.getElementById('tolet').onclick=()=>{document.getElementById('lsel').value=a;asks();};
+  document.getElementById('tolet').onclick=()=>{document.getElementById('lsel').value=a;asks();fillTo();};
   if(scroll&&innerWidth<860)document.getElementById('profile').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 }
 function barGroup(title,items){
@@ -230,7 +237,35 @@ function modelAsks(d){
 function asks(){
   const d=BY[document.getElementById('lsel').value];
   const m=modelAsks(d), s=d.AMD.map((x,i)=>({id:'s'+i,on:false,t:x.p}));
-  document.getElementById('asks').innerHTML=`<p class="note" style="margin:4px 0">Suggested asks for ${esc(d.s)}</p>`+m.map(x=>`<label><input type="checkbox" data-t="${esc(x.t)}" ${x.on?'checked':''}><span>${esc(x.t)}</span></label>`).join('')+(s.length?`<p class="note" style="margin:12px 0 4px">State-specific amendments found in the research (technical; edit before sending)</p>`+s.map(x=>`<label><input type="checkbox" data-t="${esc(x.t)}"><span>${esc(x.t)}</span></label>`).join(''):'');
+  document.getElementById('asks').innerHTML=`<p class="note" style="margin:4px 0">Suggested asks for ${esc(d.s)}</p>`+m.map(x=>`<label><input type="checkbox" data-id="${x.id}" data-t="${esc(x.t)}" ${x.on?'checked':''}><span>${esc(x.t)}</span></label>`).join('')+(s.length?`<p class="note" style="margin:12px 0 4px">State-specific amendments found in the research (technical; edit before sending)</p>`+s.map(x=>`<label><input type="checkbox" data-t="${esc(x.t)}"><span>${esc(x.t)}</span></label>`).join(''):'');
+  letter();
+}
+function compare(d,ids){
+  const tests={m1:[x=>x.bind!=='18','let a person under 18 be bound to an agreement by some route'],
+    m2:[x=>x.bind==='Any age','let a court or a statute make a minor’s agreement binding at any age'],
+    m3:[x=>x.bank==='Any age','let a minor of any age hold a bank account in their own name'],
+    m4:[x=>x.utma==18,'hand UTMA money over to the young person at 18'],
+    m5:[x=>String(x.npd).startsWith('No'),'set no minimum age for nonprofit directors']};
+  return ids.filter(i=>tests[i]).map(i=>{const [ok,what]=tests[i];const hit=POP.filter(a=>a!==d.a&&BY[a]&&ok(BY[a]));
+    return hit.length?`${hit.length} other states already ${what}, including ${plainList(hit.slice(0,3).map(a=>BY[a].s))}.`:''}).filter(Boolean);
+}
+function fillTo(){
+  const a=document.getElementById('lsel').value,rows=L.states[a]||[],to=document.getElementById('lto');
+  to.innerHTML=rows.map((r,i)=>`<option value="${i}">${esc(r.title+' '+r.name)}, chair, ${esc(r.committee||r.chamber)}</option>`).join('')+'<option value="own">My own legislator (type the name below)</option>';
+  to.value=rows.length?'0':'own';pickTo();
+}
+function pickTo(){
+  const a=document.getElementById('lsel').value,v=document.getElementById('lto').value,r=(L.states[a]||[])[+v],n=document.getElementById('lname'),c=document.getElementById('lcontact');
+  if(r){n.value=r.title+' '+r.name;n.dataset.auto='1'}else if(n.dataset.auto){n.value='';delete n.dataset.auto}
+  if(r){const bits=[];
+    if(r.email)bits.push(`<p>Email: <a href="mailto:${esc(r.email)}">${esc(r.email)}</a></p>`);
+    if(r.contact_form)bits.push(`<p>${link(r.contact_form,'Official contact form')}</p>`);
+    if(r.phone)bits.push(`<p>Phone: ${esc(r.phone)}</p>`);
+    if(r.profile)bits.push(`<p>${link(r.profile,'Official member page')}</p>`);
+    if(r.caution)bits.push(`<p><b>Check first:</b> ${esc(r.caution)}</p>`);
+    bits.push(`<p class="note">Listed as chair on ${link(r.source,'the legislature’s site')} when checked on December 13, 2026. Many chairs change when new sessions start in January 2027.</p>`);
+    c.innerHTML=bits.join('');c.hidden=false}
+  else{c.innerHTML=(L.states[a]||[]).length?'<p class="note">Type your legislator’s title and name above.</p>':'<p class="note">The committee chair couldn’t be confirmed on this state’s legislature site. Type your legislator’s title and name above.</p>';c.hidden=false}
   letter();
 }
 function letter(){
@@ -238,7 +273,8 @@ function letter(){
   const v=id=>document.getElementById(id).value.trim();
   const who=v('lname')||'Representative or Senator [name]', me=v('lme')||'[Your name]', city=v('lcity')||'[your town]';
   const roles={resident:'a resident of',parent:'a parent in',teacher:'a teacher and coach in',student:'a student in',funder:'someone who funds young people’s projects, writing about'};
-  const picked=[...document.querySelectorAll('#asks input:checked')].map(i=>i.dataset.t);
+  const checked=[...document.querySelectorAll('#asks input:checked')],picked=checked.map(i=>i.dataset.t);
+  const cmp=document.getElementById('lcmp').checked?compare(d,checked.map(i=>i.dataset.id)):[];
   const now=d.bind==='18'?`a person under 18 can receive a grant only through a parent or a custodian, and any agreement they sign for it can be undone because of their age.`:d.bind==='Any age'?`a young person can be bound to a grant agreement only through a court order or a narrow statutory exception (${d.route}). Most funders will not go through that process, so in practice they require applicants to be 18.`:`a person under 18 can sign a binding grant agreement only after going to court, through emancipation or a similar order, from age ${d.bind}. Most funders will not ask a teenager to do that, so in practice they require applicants to be 18.`;
   const t=`Dear ${who},
 
@@ -248,7 +284,7 @@ Science fairs and robotics competitions such as FIRST already show that teenager
 
 Specifically, I ask you to:
 ${picked.length?picked.map((p,i)=>`${i+1}. ${p}`).join('\n'):'1. [Choose at least one ask]'}
-
+${cmp.length?`\n${d.s} would not be alone. ${cmp.join(' ')}\n`:''}
 These changes would keep parents involved. A parent or guardian would still consent in writing, the money would go to an account in the young person’s own name, and the rule would cover only educational, research and creative projects.
 
 I would be glad to share the research behind this letter. Thank you for your time and for your work for ${city}.
@@ -257,17 +293,22 @@ Sincerely,
 ${me}
 ${city}, ${d.s}`;
   document.getElementById('ltext').value=t;
+  const r=(L.states[d.a]||[])[+document.getElementById('lto').value],m=document.getElementById('lmail');
+  if(r&&r.email){m.href=`mailto:${r.email}?subject=${encodeURIComponent('Grant and prize money for young people’s projects in '+d.s)}&body=${encodeURIComponent(t)}`;m.hidden=false}else{m.hidden=true;m.removeAttribute('href')}
 }
 function fed(F){document.getElementById('fed').innerHTML=F.map(f=>`<details><summary>${esc(f.rule)}</summary><p>${esc(f.text)}</p><p class="src">${link(f.url,'read the source')}</p></details>`).join('')}
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json()),fetch('verified.json').then(r=>r.json()).catch(()=>({states:{}}))]).then(([d,f,v])=>{
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json()),fetch('verified.json').then(r=>r.json()).catch(()=>({states:{}})),fetch('legislators.json').then(r=>r.json()).catch(()=>({states:{}}))]).then(([d,f,v,l])=>{
+  L=l&&l.states?l:{states:{}};
   V=v&&v.states?v:{states:{}};D=d;D.forEach(x=>BY[x.a]=x);
   const opts=[...D].sort((a,b)=>a.s.localeCompare(b.s)).map(x=>`<option value="${x.a}">${esc(x.s)}</option>`).join('');
   document.getElementById('sel').innerHTML=opts;document.getElementById('lsel').innerHTML=opts;
   figs();tiles();charts();rank();fed(f);
   const h=location.hash.slice(1).toUpperCase();show(BY[h]?h:'CA');
   document.getElementById('sel').onchange=e=>show(e.target.value);
-  document.getElementById('lsel').value='CA';asks();
-  document.getElementById('lsel').onchange=asks;
+  document.getElementById('lsel').value='CA';asks();fillTo();
+  document.getElementById('lsel').onchange=()=>{asks();fillTo()};
+  document.getElementById('lto').onchange=pickTo;document.getElementById('lcmp').onchange=letter;
+  document.getElementById('lname').addEventListener('input',e=>delete e.target.dataset.auto);
   document.getElementById('asks').onchange=letter;
   ['lname','lme','lcity','lrole'].forEach(id=>document.getElementById(id).oninput=letter);
   document.getElementById('lrole').onchange=letter;

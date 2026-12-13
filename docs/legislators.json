@@ -1,0 +1,995 @@
+{
+ "_about": "Chairs of the committee in each chamber that hears contract and civil-law bills (usually Judiciary), read from official legislature sites on 2026-12-13. Most are 2025–2026 chairs; many change in January 2027.",
+ "checked": "2026-12-13",
+ "states": {
+  "AK": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Matt Claman",
+    "phone": "(907) 465-4919",
+    "profile": "https://akleg.gov/legislator.php?id=cla",
+    "source": "https://info.akleg.gov/docs/pdf/commlist.pdf"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Andrew Gray",
+    "phone": "(907) 465-4940",
+    "profile": "https://www.akleg.gov/basis/Member/Detail/34?code=GRY",
+    "source": "https://info.akleg.gov/docs/pdf/commlist.pdf"
+   }
+  ],
+  "AL": [
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "David Faulkner",
+    "phone": "(334) 261-0442",
+    "profile": "https://alaleg.gov/house/leaders-and-members/david-faulkner",
+    "source": "https://alaleg.gov/committees/house/judiciary"
+   }
+  ],
+  "AR": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Alan Clark",
+    "email": "alan.clark@senate.ar.gov",
+    "phone": "(501) 844-6800",
+    "profile": "https://arkleg.state.ar.us/Legislators/Detail?member=A.+Clark&ddBienniumSession=2025%2F2026F",
+    "source": "https://arkleg.state.ar.us/Committees/Detail?code=420"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Carol Dalby",
+    "email": "carol.dalby@arkansashouse.org",
+    "phone": "870-772-1255",
+    "profile": "https://arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2027%2F2027R",
+    "source": "https://arkleg.state.ar.us/Committees/Detail?code=820"
+   }
+  ],
+  "AZ": [],
+  "CA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Standing Committee on Judiciary",
+    "title": "Senator",
+    "name": "Thomas J. Umberg",
+    "contact_form": "https://sd34.senate.ca.gov/contact",
+    "phone": "(916) 651-4034",
+    "profile": "https://sd34.senate.ca.gov/",
+    "source": "https://sjud.senate.ca.gov/members",
+    "caution": "Senator Umberg is leaving the Senate; the 2027 chair isn’t posted yet."
+   },
+   {
+    "chamber": "Assembly",
+    "committee": "Assembly Committee on Judiciary",
+    "title": "Assemblymember",
+    "name": "Ash Kalra",
+    "contact_form": "https://kalra.asmdc.org/contact-ash",
+    "phone": "(916) 319-2025",
+    "profile": "https://kalra.asmdc.org/biography",
+    "source": "https://ajud.assembly.ca.gov/"
+   }
+  ],
+  "CO": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Mike Weissman",
+    "email": "mike.weissman.senate@coleg.gov",
+    "phone": "303-866-4879",
+    "profile": "https://leg.colorado.gov/legislators/mike-weissman",
+    "source": "https://leg.colorado.gov/committees/2026A/senate/Judiciary"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Javier Mabrey",
+    "email": "javier.mabrey.house@coleg.gov",
+    "phone": "303-866-2966",
+    "profile": "https://leg.colorado.gov/legislators/javier-mabrey",
+    "source": "https://leg.colorado.gov/committees/2026A/house/Judiciary"
+   }
+  ],
+  "CT": [
+   {
+    "chamber": "Senate",
+    "committee": "Judiciary Committee (joint committee; Senate Chair)",
+    "title": "Senator",
+    "name": "Gary Winfield",
+    "email": "Winfield@senatedems.ct.gov",
+    "contact_form": "https://senatedems.ct.gov/senator/gary-winfield/email-contact",
+    "phone": "860-240-0475",
+    "profile": "https://senatedems.ct.gov/senator/gary-winfield",
+    "source": "https://prdext3.cga.ct.gov/2026/bul/SupDoc/commassignment.htm"
+   },
+   {
+    "chamber": "House",
+    "committee": "Judiciary Committee (joint committee; House Chair)",
+    "title": "Representative",
+    "name": "Steven Stafstrom",
+    "email": "Steve.Stafstrom@cga.ct.gov",
+    "phone": "(860) 240-8585",
+    "profile": "https://www.housedems.ct.gov/node/102",
+    "source": "https://www.housedems.ct.gov/node/102"
+   }
+  ],
+  "DC": [
+   {
+    "chamber": "Council",
+    "committee": "Committee on the Judiciary and Public Safety",
+    "title": "Councilmember",
+    "name": "Brooke Pinto",
+    "email": "bpinto@dccouncil.gov",
+    "phone": "(202) 724-8058",
+    "profile": "https://dccouncil.gov/council/ward-2-councilmember-brooke-pinto/",
+    "source": "https://dccouncil.gov/committees/committee-judiciary-public-safety/"
+   }
+  ],
+  "DE": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Darius J. Brown",
+    "email": "Darius.Brown@delaware.gov",
+    "phone": "302-744-4286",
+    "profile": "https://legis.delaware.gov/AssemblyMember/150/Brown",
+    "source": "https://legis.delaware.gov/CommitteeDetail?committeeId=655"
+   }
+  ],
+  "FL": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary",
+    "title": "Senator",
+    "name": "James Buchanan",
+    "phone": "(850) 487-5022",
+    "profile": "https://flsenate.gov/Senators/S22",
+    "source": "https://flsenate.gov/Committees/Show/JU"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Kaylee Tuck",
+    "contact_form": "https://www.flhouse.gov/Sections/Representatives/contactmember.aspx?MemberId=4776&SessionId=113",
+    "profile": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4776",
+    "source": "https://www.flhouse.gov/Sections/Committees/committeesdetail.aspx?CommitteeId=3399",
+    "caution": "One news report named a different chair; check before sending."
+   }
+  ],
+  "GA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary",
+    "title": "Senator",
+    "name": "Brian Strickland",
+    "source": "https://www.legis.ga.gov/api/document/docs/default-source/secretary-of-the-senate-document-library/2025-committee-long-list.pdf?sfvrsn=6ae05da0_8"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee (civil)",
+    "title": "Representative",
+    "name": "Stan Gunter",
+    "email": "stan.gunter@house.ga.gov",
+    "phone": "404.656.5125",
+    "source": "https://www.legis.ga.gov/api/document/docs/default-source/house-document-library/house-member-directory.pdf"
+   }
+  ],
+  "HI": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary (JDC)",
+    "title": "Senator",
+    "name": "Karl Rhoads",
+    "email": "senrhoads@capitol.hawaii.gov",
+    "phone": "808-586-6130",
+    "profile": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=201&year=2026",
+    "source": "https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_JDC_09-15-26_INFO_.HTM"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Judiciary & Hawaiian Affairs (JHA)",
+    "title": "Representative",
+    "name": "David A. Tarnas",
+    "email": "reptarnas@capitol.hawaii.gov",
+    "phone": "808-586-8510",
+    "profile": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=135&year=2026",
+    "source": "https://data.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_JHA_03-31-26_.HTM"
+   }
+  ],
+  "IA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Jason Schultz",
+    "email": "jason.schultz@legis.iowa.gov",
+    "phone": "515.281.3371",
+    "profile": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=6588",
+    "source": "https://www.legis.iowa.gov/committees/committee?groupID=697&ga=91"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Steven C. Holt",
+    "email": "steven.holt@legis.iowa.gov",
+    "phone": "515.281.3221",
+    "profile": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=14802",
+    "source": "https://www.legis.iowa.gov/committees/committee?ga=91&groupID=689"
+   }
+  ],
+  "ID": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary & Rules Committee",
+    "title": "Senator",
+    "name": "Todd M. Lakey",
+    "email": "TLakey@senate.idaho.gov",
+    "phone": "(208) 332-1328",
+    "profile": "https://legislature.idaho.gov/legislators/membership/2026/id2132",
+    "source": "https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/SJR/"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary, Rules and Administration Committee",
+    "title": "Representative",
+    "name": "Bruce D. Skaug",
+    "email": "BSkaug@house.idaho.gov",
+    "phone": "(208) 332-1178",
+    "profile": "https://legislature.idaho.gov/legislators/membership/2026/id6708",
+    "source": "https://legislature.idaho.gov/sessioninfo/2026/standingcommittees/hjud/"
+   }
+  ],
+  "IL": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Michael E. Hastings",
+    "phone": "(217) 782-9595",
+    "profile": "https://beta.ilga.gov/Senate/Members/Details/3293",
+    "source": "https://beta.ilga.gov/Senate/Committees/Members/3089"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary - Civil Committee",
+    "title": "Representative",
+    "name": "Jennifer Gong-Gershowitz",
+    "phone": "(217) 782-4194",
+    "profile": "https://beta.ilga.gov/House/Members/Details/3352",
+    "source": "https://ilga.gov/House/hearings/details/3062/23132"
+   }
+  ],
+  "IN": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary",
+    "title": "Senator",
+    "name": "Cyndi Carrasco",
+    "contact_form": "https://www.indianasenaterepublicans.com/contact-me-s36",
+    "phone": "800-382-9467",
+    "profile": "https://iga.in.gov/legislative/2027/legislators/legislator_cyndi_carrasco_1",
+    "source": "https://iga.in.gov/2027/committees/senate/judiciary"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary",
+    "title": "Representative",
+    "name": "Jennifer Meltzer",
+    "phone": "317-232-9782",
+    "profile": "https://iga.in.gov/legislative/2027/legislators/legislator_jennifer_meltzer_1",
+    "source": "https://iga.in.gov/2027/committees/house/judiciary",
+    "caution": "One news report named a different 2027 chair; check before sending."
+   }
+  ],
+  "KS": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary",
+    "title": "Senator",
+    "name": "Kellie Warren",
+    "email": "Kellie.Warren@senate.ks.gov",
+    "phone": "785-296-7646",
+    "profile": "https://kslegislature.gov/b2025_26/legislators/sen_warren_kellie_1/",
+    "source": "https://kslegislature.gov/li/b2025_26/committees/ctte_s_jud_1/"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Judiciary",
+    "title": "Representative",
+    "name": "Susan Humphries",
+    "email": "Susan.Humphries@house.ks.gov",
+    "phone": "785 296-7699",
+    "profile": "https://kslegislature.gov/b2025_26/legislators/rep_humphries_susan_1/",
+    "source": "https://kslegislature.gov/li/b2025_26/committees/ctte_h_jud_1/"
+   }
+  ],
+  "KY": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Standing Committee on Judiciary",
+    "title": "Senator",
+    "name": "Brandon J. Storm",
+    "email": "Brandon.Storm@kylegislature.gov",
+    "contact_form": "https://apps.legislature.ky.gov/Legislators/Contact/Sen-21.html",
+    "phone": "502-564-8100",
+    "profile": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=121",
+    "source": "https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=78&CommitteeType=Senate%20Standing%20Committee"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Standing Committee on Judiciary",
+    "title": "Representative",
+    "name": "Daniel Elliott",
+    "email": "Daniel.Elliott@kylegislature.gov",
+    "contact_form": "https://apps.legislature.ky.gov/Legislators/Contact/House-054.html",
+    "phone": "502-564-8100",
+    "profile": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=54",
+    "source": "https://legislature.ky.gov/Committees/Pages/Committee-Details.aspx?CommitteeRSN=92&CommitteeType=House%20Standing%20Committee"
+   }
+  ],
+  "LA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary A",
+    "title": "Senator",
+    "name": "Gregory A. Miller",
+    "email": "sen19@legis.la.gov",
+    "contact_form": "https://senate.la.gov/Senators_ByEmail.aspx",
+    "profile": "https://senate.la.gov/smembers.aspx?ID=19",
+    "source": "https://senate.la.gov/Sen_Committees/JudiciaryA"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Civil Law and Procedure",
+    "title": "Representative",
+    "name": "Nicholas Muscarello, Jr.",
+    "email": "muscarellon@legis.la.gov",
+    "contact_form": "https://www.house.louisiana.gov/H_Reps/H_Reps_email2",
+    "profile": "https://www.house.louisiana.gov/h_reps/members.aspx?ID=86",
+    "source": "https://www.house.louisiana.gov/H_Cmtes/CivilLaw"
+   }
+  ],
+  "MA": [
+   {
+    "chamber": "Senate",
+    "committee": "Joint Committee on the Judiciary",
+    "title": "Senator",
+    "name": "Lydia Edwards",
+    "email": "Lydia.Edwards@masenate.gov",
+    "phone": "(617) 722-1634",
+    "profile": "https://malegislature.gov/Legislators/Profile/LME0",
+    "source": "https://malegislature.gov/Committees/Detail/J19/Members"
+   },
+   {
+    "chamber": "House",
+    "committee": "Joint Committee on the Judiciary",
+    "title": "Representative",
+    "name": "Michael S. Day",
+    "email": "Michael.Day@mahouse.gov",
+    "phone": "(617) 722-2396",
+    "profile": "https://malegislature.gov/Legislators/Profile/MSD1",
+    "source": "https://malegislature.gov/Committees/Detail/J19/Members"
+   }
+  ],
+  "MD": [
+   {
+    "chamber": "Senate",
+    "committee": "Judicial Proceedings Committee",
+    "title": "Senator",
+    "name": "William C. Smith, Jr.",
+    "email": "will.smith@senate.maryland.gov",
+    "phone": "410-841-3634",
+    "profile": "https://www.mgaleg.maryland.gov/mgawebsite/Members/Details/smith02",
+    "source": "https://www.mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpr"
+   },
+   {
+    "chamber": "House of Delegates",
+    "committee": "Judiciary Committee",
+    "title": "Delegate",
+    "name": "J. Sandy Bartlett",
+    "email": "sandy.bartlett@house.maryland.gov",
+    "phone": "410-841-3370",
+    "profile": "https://www.mgaleg.maryland.gov/mgawebsite/Members/Details/bartlett02",
+    "source": "https://www.mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jud"
+   }
+  ],
+  "ME": [
+   {
+    "chamber": "Senate",
+    "committee": "Joint Standing Committee on Judiciary",
+    "title": "Senator",
+    "name": "Anne Carney",
+    "email": "Anne.Carney@legislature.maine.gov",
+    "contact_form": "https://legislature.maine.gov/contact",
+    "phone": "(207) 287-1515",
+    "profile": "https://legislature.maine.gov/District29",
+    "source": "https://mainelegislature.org/house/Repository/Documents/132/132JointStandingCommitteeList.pdf"
+   },
+   {
+    "chamber": "House",
+    "committee": "Joint Standing Committee on Judiciary",
+    "title": "Representative",
+    "name": "Amy D. Kuhn",
+    "email": "Amy.Kuhn@legislature.maine.gov",
+    "profile": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1474",
+    "source": "https://mainelegislature.org/house/Repository/Documents/132/132JointStandingCommitteeList.pdf"
+   }
+  ],
+  "MI": [
+   {
+    "chamber": "Senate",
+    "committee": "Civil Rights, Judiciary, and Public Safety",
+    "title": "Senator",
+    "name": "Stephanie Chang",
+    "profile": "https://senatedems.com/chang",
+    "source": "https://committees.senate.michigan.gov/information/committees/all-committees/2025-2026/civil-rights-judiciary-and-public-safety/"
+   },
+   {
+    "chamber": "House",
+    "committee": "Judiciary",
+    "title": "Representative",
+    "name": "Sarah Lightner",
+    "source": "https://www.house.mi.gov/media/PDFs/Scheduling/StandingCommittees.pdf"
+   }
+  ],
+  "MN": [
+   {
+    "chamber": "Senate",
+    "committee": "Judiciary and Public Safety",
+    "title": "Senator",
+    "name": "Ron Latz",
+    "contact_form": "https://www.mnsenate.gov/members/email-form/1102",
+    "phone": "651-297-8065",
+    "profile": "https://www.mnsenate.gov/members/member_bio.html?leg_id=10772",
+    "source": "https://assets.mnsenate.gov/committees/2025-2026/info/comlegal.pdf"
+   },
+   {
+    "chamber": "House of Representatives",
+    "committee": "Judiciary Finance and Civil Law",
+    "title": "Representative",
+    "name": "Peggy Scott",
+    "email": "rep.peggy.scott@house.mn.gov",
+    "phone": "651-296-4231",
+    "profile": "https://www.house.mn.gov/members/profile/15314",
+    "source": "https://www.house.mn.gov/committees/home/94015"
+   },
+   {
+    "chamber": "House of Representatives",
+    "committee": "Judiciary Finance and Civil Law",
+    "title": "Representative",
+    "name": "Tina Liebling",
+    "email": "rep.tina.liebling@house.mn.gov",
+    "phone": "651-296-0573",
+    "profile": "https://www.house.mn.gov/members/profile/12268",
+    "source": "https://www.house.mn.gov/committees/home/94015"
+   }
+  ],
+  "MO": [
+   {
+    "chamber": "Senate",
+    "committee": "Judiciary and Civil and Criminal Jurisprudence",
+    "title": "Senator",
+    "name": "Nick Schroer",
+    "phone": "573-751-1282",
+    "profile": "https://senate.mo.gov/Senators/Member/02",
+    "source": "https://senate.mo.gov/Committees/CommitteeDetails/39"
+   },
+   {
+    "chamber": "House of Representatives",
+    "committee": "Judiciary",
+    "title": "Representative",
+    "name": "Cameron Bunting Parker",
+    "email": "Cameron.Bunting.Parker@house.mo.gov",
+    "phone": "573-751-3629",
+    "source": "https://house.mo.gov/PressRelease.aspx?prid=267"
+   }
+  ],
+  "MS": [
+   {
+    "chamber": "Senate",
+    "committee": "Judiciary, Division A",
+    "title": "Senator",
+    "name": "Brice Wiggins",
+    "email": "bwiggins@senate.ms.gov",
+    "phone": "(601) 359-3237",
+    "source": "https://billstatus.ls.state.ms.us/htms/s_cmtememb.xml"
+   },
+   {
+    "chamber": "House of Representatives",
+    "committee": "Judiciary A",
+    "title": "Representative",
+    "name": "Joey Hood",
+    "source": "https://billstatus.ls.state.ms.us/htms/h_cmtememb.xml"
+   }
+  ],
+  "MT": [
+   {
+    "chamber": "Senate",
+    "committee": "Judiciary",
+    "title": "Senator",
+    "name": "Vince Ricci",
+    "email": "Vince.Ricci@legmt.gov",
+    "profile": "https://archive.legmt.gov/legislator-information/roster/individual/6287.html",
+    "source": "https://static.legmt.gov/Sessions/70th/2027-Senate-Committees-Condensed.pdf"
+   },
+   {
+    "chamber": "House",
+    "committee": "Judiciary",
+    "title": "Representative",
+    "name": "Braxton Mitchell",
+    "email": "Braxton.Mitchell@legmt.gov",
+    "profile": "https://archive.legmt.gov/legislator-information/roster/individual/7760.html",
+    "source": "https://static.legmt.gov/Sessions/70th/2027-House-Committees-Condensed.pdf"
+   }
+  ],
+  "NC": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Standing Committee on Judiciary",
+    "title": "Senator",
+    "name": "Danny Earl Britt, Jr.",
+    "contact_form": "https://ncleg.gov/Members/ContactMember/S/399",
+    "phone": "(919) 733-5651",
+    "profile": "https://ncleg.gov/Members/Biography/S/399",
+    "source": "https://ncleg.gov/Committees/CommitteeInfo/Senate%20Standing/147",
+    "caution": "One of three co-chairs."
+   },
+   {
+    "chamber": "House",
+    "committee": "House Standing Committee on Judiciary 1",
+    "title": "Representative",
+    "name": "Ted Davis, Jr.",
+    "contact_form": "https://www.ncleg.gov/Members/ContactMember/H/637",
+    "phone": "919-733-5786",
+    "profile": "https://www.ncleg.gov/Members/Biography/H/637",
+    "source": "https://www.ncleg.gov/Committees/CommitteeInfo/House+Standing/35"
+   }
+  ],
+  "ND": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Diane Larson",
+    "profile": "https://ndlegis.gov/biography/diane-larson",
+    "source": "https://ndlegis.gov/biography/diane-larson"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Pat D. Heinert",
+    "profile": "https://ndlegis.gov/biography/pat-d-heinert",
+    "source": "https://ndlegis.gov/node/30893"
+   }
+  ],
+  "NE": [
+   {
+    "chamber": "Legislature",
+    "committee": "Judiciary Committee",
+    "title": "Senator",
+    "name": "Carolyn Bosn",
+    "email": "carolyn.bosn@leg.ne.gov",
+    "contact_form": "https://www.nebraskalegislature.gov/contact/email_form.php",
+    "phone": "(402) 471-2731",
+    "profile": "https://www.nebraskalegislature.gov/senators/landing-pages/index.php?SenatorID=205",
+    "source": "https://www.nebraskalegislature.gov/committees/landing_pages/index.php?cid=9"
+   }
+  ],
+  "NH": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Bill Gannon",
+    "email": "William.Gannon@gc.nh.gov",
+    "phone": "603-271-3077",
+    "profile": "https://www.gc.nh.gov/Senate/members/webpages/district23.aspx",
+    "source": "https://www.gc.nh.gov/senate/committees/committee_details.aspx?cc=33",
+    "caution": "The committee page and the senator’s own page disagree on who chairs Judiciary."
+   },
+   {
+    "chamber": "House of Representatives",
+    "committee": "Judiciary",
+    "title": "Representative",
+    "name": "Bob Lynn",
+    "profile": "https://gc.nh.gov/house/members/member.aspx?member=409037",
+    "source": "https://gc.nh.gov/house/committees/links.aspx?id=5&x=2"
+   }
+  ],
+  "NJ": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Brian P. Stack",
+    "source": "https://pub.njleg.gov/publications/legislative-calendar/120426.htm"
+   },
+   {
+    "chamber": "General Assembly",
+    "committee": "Assembly Judiciary Committee",
+    "title": "Assemblywoman",
+    "name": "Ellen J. Park",
+    "source": "https://pub.njleg.gov/publications/legislative-calendar/120426.htm"
+   }
+  ],
+  "NM": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Joseph Cervantes",
+    "email": "joseph.cervantes@nmlegis.gov",
+    "profile": "https://www.nmlegis.gov/Members/Legislator?SponCode=SCERV",
+    "source": "https://www.nmlegis.gov/(X(1)S(xtygtq0lkeibff5f23mdekue))/Committee/Standing_Committee?CommitteeCode=SJC"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Christine Chandler",
+    "email": "christine.chandler@nmlegis.gov",
+    "profile": "https://www.nmlegis.gov/Members/Legislator?SponCode=HCHAN",
+    "source": "https://nmlegis.gov/Committee/Standing_Committee?CommitteeCode=HJC"
+   }
+  ],
+  "NV": [
+   {
+    "chamber": "Senate",
+    "committee": "Judiciary",
+    "title": "Senator",
+    "name": "Melanie Scheible",
+    "email": "Melanie.Scheible@sen.state.nv.us",
+    "phone": "(775) 684-1421",
+    "profile": "https://www.leg.state.nv.us/App/Legislator/A/Senate/83rd2025/9",
+    "source": "https://archive.leg.state.nv.us/Session/83rd2025/Minutes/Senate/JUD/Final/1095.pdf",
+    "caution": "Chair in 2025; the 2027 Senate Judiciary chair isn’t posted yet."
+   },
+   {
+    "chamber": "Assembly",
+    "committee": "Judiciary",
+    "title": "Assemblywoman",
+    "name": "Brittney M. Miller",
+    "email": "Brittney.Miller@asm.state.nv.us",
+    "phone": "(775) 684-8833",
+    "profile": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/84th2027/5",
+    "source": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/84th2027/5"
+   }
+  ],
+  "NY": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Standing Committee on Judiciary",
+    "title": "Senator",
+    "name": "Luis R. Sepulveda",
+    "contact_form": "https://www.nysenate.gov/senators/luis-r-sepulveda/contact",
+    "profile": "https://www.nysenate.gov/senators/luis-r-sepulveda",
+    "source": "https://www.nysenate.gov/committees/judiciary?page=4"
+   },
+   {
+    "chamber": "Assembly",
+    "committee": "Assembly Standing Committee on Judiciary",
+    "title": "Assemblymember",
+    "name": "Charles D. Lavine",
+    "contact_form": "https://www.assembly.ny.gov/mem/Charles-D-Lavine/contact/",
+    "profile": "https://www.assembly.ny.gov/mem/Charles-D-Lavine/",
+    "source": "https://www.assembly.ny.gov/mem/Charles-D-Lavine/bio"
+   }
+  ],
+  "OH": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Theresa Gavarone",
+    "contact_form": "https://ohiosenate.gov/members/theresa-gavarone/contact",
+    "phone": "(614) 466-8060",
+    "profile": "https://ohiosenate.gov/senators/gavarone",
+    "source": "https://ohiosenate.gov/senators/gavarone"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Jim Thomas",
+    "contact_form": "https://ohiohouse.gov/members/jim-thomas/contact",
+    "phone": "(614) 466-8030",
+    "profile": "https://ohiohouse.gov/members/jim-thomas",
+    "source": "https://ohiohouse.gov/committees/judiciary"
+   }
+  ],
+  "OK": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Brent Howard",
+    "profile": "https://oksenate.gov/senators/brent-howard",
+    "source": "https://accessible.oksenate.gov/committees/judiciary"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Judiciary - Civil",
+    "title": "Representative",
+    "name": "Bob Ed Culver",
+    "phone": "(405) 557-7408",
+    "profile": "https://okhouse.gov/representatives/bob-culver",
+    "source": "https://www.okhouse.gov/committees/house/judciv"
+   }
+  ],
+  "OR": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee On Judiciary",
+    "title": "Senator",
+    "name": "Floyd Prozanski",
+    "email": "Sen.FloydProzanski@oregonlegislature.gov",
+    "phone": "503-986-1704",
+    "profile": "https://www.oregonlegislature.gov/prozanski",
+    "source": "https://olis.oregonlegislature.gov/liz/2025I1/Downloads/RecordingLog/SJUD/2025-11-17-11-30"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee On Judiciary",
+    "title": "Representative",
+    "name": "Jason Kropf",
+    "email": "Rep.JasonKropf@oregonlegislature.gov",
+    "phone": "503-986-1454",
+    "profile": "https://www.oregonlegislature.gov/kropf",
+    "source": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/CommitteeAgenda/HJUD/2026-02-25-15-00/0"
+   }
+  ],
+  "PA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Lisa Baker",
+    "phone": "(717) 787-7428",
+    "profile": "https://www.palegis.us/senate/members/bio/1077/sen-baker",
+    "source": "https://legis.state.pa.us/Wu01/LI/LM/Sen_Committee_Assign.pdf",
+    "caution": "Chair in 2025–2026; 2027–2028 assignments aren’t posted yet."
+   }
+  ],
+  "RI": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary",
+    "title": "Senator",
+    "name": "Matthew L. LaMountain",
+    "email": "sen-lamountain@rilegislature.gov",
+    "profile": "https://rilegislature.gov/senators/lamountain/Pages/Biography.aspx",
+    "source": "https://www.rilegislature.gov/senators/Docs/sleaders_comm.pdf"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Judiciary",
+    "title": "Representative",
+    "name": "Carol Hagan McEntee",
+    "email": "rep-mcentee@rilegislature.gov",
+    "profile": "https://rilegislature.gov/representatives/McEntee",
+    "source": "https://www.rilegislature.gov/representatives/Docs/hleaders_comm.pdf"
+   }
+  ],
+  "SC": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Luke A. Rankin",
+    "contact_form": "https://www.scstatehouse.gov/email.php?T=M&C=1511363455",
+    "phone": "(803) 212-6610",
+    "profile": "https://www.scstatehouse.gov/member.php?code=1511363455",
+    "source": "https://www.scstatehouse.gov/CommitteeInfo/senatejudiciary.php"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Wm. Weston J. Newton",
+    "contact_form": "https://www.scstatehouse.gov/email.php?T=M&C=1418749830",
+    "phone": "(803) 734-3120",
+    "profile": "https://www.scstatehouse.gov/member.php?code=1418749830",
+    "source": "https://www.scstatehouse.gov/CommitteeInfo/HouseJudiciaryCommittee.php"
+   }
+  ],
+  "SD": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary",
+    "title": "Senator",
+    "name": "Michael H. Rohl",
+    "email": "Michael.Rohl@sdlegislature.gov",
+    "phone": "605-773-3821",
+    "source": "https://sdlegislature.gov/api/SessionCommittees/Detail/1352"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary",
+    "title": "Representative",
+    "name": "Scott Odenbach",
+    "email": "Scott.Odenbach@sdlegislature.gov",
+    "phone": "605-773-3851",
+    "source": "https://sdlegislature.gov/api/SessionCommittees/Detail/1336"
+   }
+  ],
+  "TN": [],
+  "TX": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on State Affairs",
+    "title": "Senator",
+    "name": "Bryan Hughes",
+    "phone": "(512) 463-0101",
+    "profile": "https://senate.texas.gov/member.php?d=1",
+    "source": "https://capitol.texas.gov/Committees/MembershipCmte.aspx?LegSess=89R&CmteCode=C570"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Judiciary & Civil Jurisprudence",
+    "title": "Representative",
+    "name": "Jeff Leach",
+    "contact_form": "https://house.texas.gov/members/2475/email",
+    "phone": "(512) 463-0544",
+    "profile": "https://house.texas.gov/members/2475",
+    "source": "https://capitol.texas.gov/Committees/MembershipCmte.aspx?LegSess=89R&CmteCode=C330"
+   }
+  ],
+  "UT": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary, Law Enforcement, and Criminal Justice Committee",
+    "title": "Senator",
+    "name": "Todd Weiler",
+    "source": "https://senate.utah.gov/wp-content/uploads/Senate-Committee-Assignments-2025-2026.pdf"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Karianne Lisonbee",
+    "profile": "https://house.utleg.gov/rep/LISONK/",
+    "source": "https://le.utah.gov/committee/committee.jsp?year=2026&com=HSTJUD"
+   }
+  ],
+  "VA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Courts of Justice",
+    "title": "Senator",
+    "name": "Scott A. Surovell",
+    "email": "senatorsurovell@senate.virginia.gov",
+    "phone": "(804) 698-7534",
+    "profile": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S100",
+    "source": "https://apps.senate.virginia.gov/Portal/Resources/Comcal.pdf"
+   },
+   {
+    "chamber": "House of Delegates",
+    "committee": "House Committee on Courts of Justice",
+    "title": "Delegate",
+    "name": "Patrick A. Hope",
+    "email": "DelPHope@house.virginia.gov",
+    "contact_form": "https://house.vga.virginia.gov/contact/H0219/new",
+    "phone": "(804) 698-1001",
+    "profile": "https://house.vga.virginia.gov/members/H0219",
+    "source": "https://house.vga.virginia.gov/committees/H08",
+    "caution": "Named as chair on the committee page, not on the member’s own page."
+   }
+  ],
+  "VT": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary",
+    "title": "Senator",
+    "name": "Nader Hashim",
+    "email": "nhashim@leg.state.vt.us",
+    "phone": "(802) 828-2228",
+    "profile": "https://legislature.vermont.gov/people/single/2026/37407",
+    "source": "https://legislature.vermont.gov/committee/detail/2026/29"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Committee on Judiciary",
+    "title": "Representative",
+    "name": "Martin LaLonde",
+    "email": "mlalonde@leg.state.vt.us",
+    "phone": "802-828-2228",
+    "profile": "https://legislature.vermont.gov/people/single/2026/24010",
+    "source": "https://legislature.vermont.gov/committee/meeting-history/2026/18"
+   }
+  ],
+  "WA": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Law & Justice Committee",
+    "title": "Senator",
+    "name": "Manka Dhingra",
+    "contact_form": "https://app.leg.wa.gov/pbc/memberEmail/45/0",
+    "phone": "(360) 786-7672",
+    "profile": "https://leg.wa.gov/legislators/member/manka-dhingra",
+    "source": "https://leg.wa.gov/about-the-legislature/committees/senate/law/"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Civil Rights & Judiciary Committee",
+    "title": "Representative",
+    "name": "Jamila Taylor",
+    "contact_form": "https://app.leg.wa.gov/pbc/house/30/1",
+    "phone": "(360) 786-7898",
+    "profile": "https://leg.wa.gov/legislators/member/jamila-taylor",
+    "source": "https://leg.wa.gov/about-the-legislature/committees/house-of-representatives/crj/"
+   }
+  ],
+  "WI": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on Judiciary and Public Safety",
+    "title": "Senator",
+    "name": "Van H. Wanggaard",
+    "profile": "https://docs.legis.wisconsin.gov/2025/legislators/senate/2832",
+    "source": "https://docs.legis.wisconsin.gov/raw/cid/1908189",
+    "caution": "Senator Wanggaard has reportedly announced his retirement; check the 2027 chair."
+   },
+   {
+    "chamber": "Assembly",
+    "committee": "Assembly Committee on Judiciary",
+    "title": "Representative",
+    "name": "Ron Tusler",
+    "profile": "https://legis.wisconsin.gov/assembly/03/Tusler/",
+    "source": "https://legis.wisconsin.gov/assembly/03/Tusler/about-ron/rons-committees/"
+   }
+  ],
+  "WV": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Committee on the Judiciary",
+    "title": "Senator",
+    "name": "Tom Willis",
+    "email": "tom.willis@wvsenate.gov",
+    "phone": "(304) 357-7867",
+    "profile": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Willis",
+    "source": "https://www.wvlegislature.gov/committees/senate/SenateCommittee.cfm?Chart=jud"
+   },
+   {
+    "chamber": "House of Delegates",
+    "committee": "House Committee on the Judiciary",
+    "title": "Delegate",
+    "name": "James Robert Akers II",
+    "email": "jb.akers@wvhouse.gov",
+    "phone": "(304) 340-3340",
+    "profile": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Akers",
+    "source": "https://www.wvlegislature.gov/committees/house/HouseCommittee.cfm?Chart=jud"
+   }
+  ],
+  "WY": [
+   {
+    "chamber": "Senate",
+    "committee": "Senate Judiciary Committee",
+    "title": "Senator",
+    "name": "Jared Olsen",
+    "source": "https://wyoleg.gov/MediaRoomDocs/Leadership%20and%20Committee%20Assignments%20Finalized%20for%2068th%20Legislature.pdf"
+   },
+   {
+    "chamber": "House",
+    "committee": "House Judiciary Committee",
+    "title": "Representative",
+    "name": "Art Washut",
+    "source": "https://wyoleg.gov/MediaRoomDocs/Leadership%20and%20Committee%20Assignments%20Finalized%20for%2068th%20Legislature.pdf"
+   }
+  ]
+ }
+}
