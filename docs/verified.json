@@ -1,6 +1,5 @@
 {
- "_how": "To mark a state as checked by a person, set verified to true and fill in by (a name, only if the reviewer agreed to be named) and date (YYYY-MM-DD). Set contact_email to the address that confirmations should go to.",
- "contact_email": "",
+ "_how": "To mark a state as checked by a person, set verified to true and fill in by (a name, only if the reviewer agreed to be named) and date (YYYY-MM-DD).",
  "states": {
   "AK": {
    "verified": false,

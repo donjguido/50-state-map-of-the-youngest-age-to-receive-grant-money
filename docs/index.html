@@ -144,7 +144,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <h2 id="review-h">Call for legal reviewers</h2>
 <p>This map was built quickly from statute text, and it needs people who read law to check it. If you’re a lawyer, a law student, a law librarian or anyone at home in state codes, you can check a state you know, fill one of the gaps above, or flag a court-approval route, emancipation rule or recent amendment that was missed.</p>
 <p><a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=legal-review.md">Send a correction</a> with the statute or case, its pinpoint and a link to the page you read, or <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money">edit the state’s file on GitHub</a>.</p>
-<p>If you’ve checked a state and it’s right, use the “Confirm it” link on that state. Once the confirmation is read, the state gets a “Verified by a human” mark, with your name only if you say it may appear.</p>
+<p>If you’ve checked a state and it’s right, use the “Confirm it on GitHub” link on that state to leave a message there. Once the confirmation is read, the state gets a “Verified by a human” mark, with your name only if you say it may appear.</p>
 </section>
 </main>
 <script>
@@ -158,8 +158,8 @@ const ORDER=['Any age','14','16','17','18'];
 let D=[],BY={},cur='CA',V={states:{}};
 const REPO='https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money';
 const isV=a=>!!(V.states[a]&&V.states[a].verified===true);
-function confirmLink(d){const e=V.contact_email;if(e&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){const sub=`Confirming ${d.s} on the youth grant age map`;const body=`Hi, I’m a person and I’ve checked the ${d.s} entry.\n\nMy name (and whether you may name me on the map):\nMy background (lawyer, law student, librarian, other):\nStatutes I checked:\nIs the entry correct? If not, what should change:\n`;return `mailto:${e}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`}return `${REPO}/issues/new?template=confirm-state.md&title=${encodeURIComponent('[Confirm] '+d.s)}`}
-function vline(d){const v=V.states[d.a];return isV(d.a)?`<span class="hv y">Verified by a human</span> <span class="note">${v.by?esc(v.by)+', ':''}${esc(v.date||'')}</span>`:`<span class="hv">Not yet verified by a human</span> <a href="${esc(confirmLink(d))}">Checked this state? Confirm it</a>`}
+function confirmLink(d){return `${REPO}/issues/new?template=confirm-state.md&title=${encodeURIComponent('[Confirm] '+d.s)}`}
+function vline(d){const v=V.states[d.a];return isV(d.a)?`<span class="hv y">Verified by a human</span> <span class="note">${v.by?esc(v.by)+', ':''}${esc(v.date||'')}</span>`:`<span class="hv">Not yet verified by a human</span> <a href="${esc(confirmLink(d))}">Checked this state? Confirm it on GitHub</a>`}
 function figs(){
   const n=k=>D.filter(d=>d.bind===k).length;
   const f=[[D.length,'states and DC mapped'],[n('Any age')+n('14')+n('16')+n('17'),'let someone under 18 sign a binding agreement by some route'],[n('Any age'),'have a route at any age, by court order or business statute'],[n('18'),'offer no route below 18'],[D.filter(d=>isV(d.a)).length,'verified by a human so far']];

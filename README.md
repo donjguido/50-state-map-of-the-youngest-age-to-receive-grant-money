@@ -31,7 +31,7 @@ To send a correction, [open a legal review issue](https://github.com/donjguido/5
 
 ### Verified by a human
 
-Each state shows a “Verified by a human” mark once a person has checked its entry and confirmed it. The page has a “Confirm it” link on every state that isn’t verified yet: it opens an email (or, until an address is set, a GitHub issue) asking for your name, your background, the statutes you checked and whether the entry is right. After reading the confirmation, the maintainer flips the switch in `docs/verified.json`. Your name appears on the map only if you say it may.
+Each state shows a “Verified by a human” mark once a person has checked its entry and confirmed it. To confirm a state, use the “Confirm it on GitHub” link on that state, or [open a confirmation](https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=confirm-state.md), and say who you are, your background, the statutes you checked and whether the entry is right. After reading it, the maintainer flips the switch in `docs/verified.json`. Your name appears on the map only if you say it may.
 
 ## Repository layout
 
