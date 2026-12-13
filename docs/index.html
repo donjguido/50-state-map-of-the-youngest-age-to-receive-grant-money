@@ -62,6 +62,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 .note{font-size:14px;color:var(--mut)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hv{display:inline-block;padding:1px 7px;border-radius:9px;font-size:12px;font-weight:700;background:var(--bg3)}.hv.y{background:var(--acc);color:#fff}.t .vk{position:absolute;top:2px;inset-inline-end:4px;font-size:10px}.t{position:relative}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body><main>
@@ -96,7 +97,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <section id="ranking">
 <h2>Most and least welcoming states</h2>
 <p class="note">Welcome score combines the youngest binding age, bank-account rules, when UTMA money is handed over, and nonprofit board rules. Weights are in the method notes. Tap a row to open the state.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>#</th><th>State</th><th>Score</th><th>Binding age</th><th>Own bank account</th><th>UTMA at</th><th>Confidence</th></tr></thead><tbody id="rank"></tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>#</th><th>State</th><th>Score</th><th>Binding age</th><th>Own bank account</th><th>UTMA at</th><th>Confidence</th><th>Human-verified</th></tr></thead><tbody id="rank"></tbody></table></div>
 </section>
 
 <section id="letter">
@@ -143,6 +144,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <h2 id="review-h">Call for legal reviewers</h2>
 <p>This map was built quickly from statute text, and it needs people who read law to check it. If you’re a lawyer, a law student, a law librarian or anyone at home in state codes, you can check a state you know, fill one of the gaps above, or flag a court-approval route, emancipation rule or recent amendment that was missed.</p>
 <p><a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=legal-review.md">Send a correction</a> with the statute or case, its pinpoint and a link to the page you read, or <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money">edit the state’s file on GitHub</a>.</p>
+<p>If you’ve checked a state and it’s right, use the “Confirm it” link on that state. Once the confirmation is read, the state gets a “Verified by a human” mark, with your name only if you say it may appear.</p>
 </section>
 </main>
 <script>
@@ -153,15 +155,19 @@ const badge=c=>c?`<span class="badge ${esc(c)}">${esc(c)}</span>`:'';
 const POS={AK:[0,0],ME:[11,0],VT:[10,1],NH:[11,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],IL:[6,2],WI:[7,2],MI:[8,2],NY:[9,2],RI:[10,2],MA:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IN:[6,3],OH:[7,3],PA:[8,3],NJ:[9,3],CT:[10,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
 const COL={'Any age':'var(--c0)','14':'var(--c14)','16':'var(--c16)','17':'var(--c17)','18':'var(--c18)'};
 const ORDER=['Any age','14','16','17','18'];
-let D=[],BY={},cur='CA';
+let D=[],BY={},cur='CA',V={states:{}};
+const REPO='https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money';
+const isV=a=>!!(V.states[a]&&V.states[a].verified===true);
+function confirmLink(d){const e=V.contact_email;if(e&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){const sub=`Confirming ${d.s} on the youth grant age map`;const body=`Hi, I’m a person and I’ve checked the ${d.s} entry.\n\nMy name (and whether you may name me on the map):\nMy background (lawyer, law student, librarian, other):\nStatutes I checked:\nIs the entry correct? If not, what should change:\n`;return `mailto:${e}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`}return `${REPO}/issues/new?template=confirm-state.md&title=${encodeURIComponent('[Confirm] '+d.s)}`}
+function vline(d){const v=V.states[d.a];return isV(d.a)?`<span class="hv y">Verified by a human</span> <span class="note">${v.by?esc(v.by)+', ':''}${esc(v.date||'')}</span>`:`<span class="hv">Not yet verified by a human</span> <a href="${esc(confirmLink(d))}">Checked this state? Confirm it</a>`}
 function figs(){
   const n=k=>D.filter(d=>d.bind===k).length;
-  const f=[[D.length,'states and DC mapped'],[n('Any age')+n('14')+n('16')+n('17'),'let someone under 18 sign a binding agreement by some route'],[n('Any age'),'have a route at any age, by court order or business statute'],[n('18'),'offer no route below 18']];
+  const f=[[D.length,'states and DC mapped'],[n('Any age')+n('14')+n('16')+n('17'),'let someone under 18 sign a binding agreement by some route'],[n('Any age'),'have a route at any age, by court order or business statute'],[n('18'),'offer no route below 18'],[D.filter(d=>isV(d.a)).length,'verified by a human so far']];
   document.getElementById('figs').innerHTML=f.map(([v,l])=>`<div class="fig"><b>${v}</b><span>${esc(l)}</span></div>`).join('');
 }
 function tiles(){
   const g=document.getElementById('tiles');
-  g.innerHTML=D.map(d=>{const [c,r]=POS[d.a];return `<button type="button" class="t${d.bind==='Any age'?' blue':''}" data-a="${d.a}" style="grid-column:${c+1};grid-row:${r+1};background:${COL[d.bind]}" title="${esc(d.s)}: ${esc(d.bind)}" aria-label="${esc(d.s)}, ${esc(d.bind)}">${d.a}<small>${d.bind==='Any age'?'any':esc(d.bind)}</small></button>`}).join('');
+  g.innerHTML=D.map(d=>{const [c,r]=POS[d.a];return `<button type="button" class="t${d.bind==='Any age'?' blue':''}" data-a="${d.a}" style="grid-column:${c+1};grid-row:${r+1};background:${COL[d.bind]}" title="${esc(d.s)}: ${esc(d.bind)}${isV(d.a)?', verified by a human':''}" aria-label="${esc(d.s)}, ${esc(d.bind)}${isV(d.a)?', verified by a human':''}">${isV(d.a)?'<span class="vk" aria-hidden="true">✓</span>':''}${d.a}<small>${d.bind==='Any age'?'any':esc(d.bind)}</small></button>`}).join('');
   g.onclick=e=>{const b=e.target.closest('.t');if(b)show(b.dataset.a,true)};
   document.getElementById('legend').innerHTML=ORDER.map(k=>`<span><i style="background:${COL[k]}"></i>${k==='Any age'?'Any age (court or statute)':k} · ${D.filter(d=>d.bind===k).length}</span>`).join('');
 }
@@ -171,7 +177,7 @@ function show(a,scroll){
   document.querySelectorAll('.t').forEach(t=>t.classList.toggle('sel',t.dataset.a===a));
   const exc=d.EXC.length?`<h3>Contracts a minor can’t undo</h3><ul>${d.EXC.map(e=>`<li>${esc(e.what)} ${badge(e.confidence)}<br><span class="src">${esc(e.cite)} · ${link(e.url,'source')}</span></li>`).join('')}</ul>`:'';
   const amd=d.AMD.length?`<h3>Laws that could be changed</h3><ul>${d.AMD.map(x=>`<li>${esc(x.p)}<br><span class="src">${esc(x.cite)} · ${link(x.url,'current text')}</span></li>`).join('')}</ul>`:'';
-  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p>
+  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p><p style="margin:6px 0">${vline(d)}</p>
   <dl class="kv"><dt>Through a parent or custodian</dt><dd>Any age</dd><dt>Signs a binding agreement</dt><dd>${esc(d.bind)}</dd><dt>Own bank account</dt><dd>${esc(d.bank)}</dd><dt>UTMA money handed over at</dt><dd>${esc(d.utma)}</dd><dt>Nonprofit director</dt><dd>${esc(d.npd)}</dd><dt>Nonprofit incorporator</dt><dd>${esc(d.npi)}</dd><dt>Age of majority</dt><dd>${esc(d.aom)}</dd></dl>
   <p style="margin:6px 0"><b>How:</b> ${esc(d.route)}</p><p class="note">${esc(d.view)}</p>
   <details><summary>Laws and sources</summary>${field('Age of majority',d.AOM)}${field('Contracts',d.CON)}${exc}${field('Bank accounts',d.BANK)}${field('UTMA custodianship',d.UTMA)}${field('Emancipation',d.EMA,d.EMA.statute?(d.EMA.min!=null?'From age '+d.EMA.min:'No age floor stated'):'No statute found')}${field('Nonprofit boards',d.NP)}${d.notes?`<h3>Also notable</h3><p>${esc(d.notes)}</p>`:''}</details>
@@ -207,7 +213,7 @@ function charts(){
 }
 function rank(){
   const t=document.getElementById('rank');
-  t.innerHTML=[...D].sort((a,b)=>a.rank-b.rank).map(d=>`<tr data-a="${d.a}" tabindex="0"><td>${d.rank}</td><td>${esc(d.s)}</td><td>${d.score}</td><td>${esc(d.bind)}</td><td>${esc(d.bank)}</td><td>${esc(d.utma)}</td><td>${badge(d.conf)}</td></tr>`).join('');
+  t.innerHTML=[...D].sort((a,b)=>a.rank-b.rank).map(d=>`<tr data-a="${d.a}" tabindex="0"><td>${d.rank}</td><td>${esc(d.s)}</td><td>${d.score}</td><td>${esc(d.bind)}</td><td>${esc(d.bank)}</td><td>${esc(d.utma)}</td><td>${badge(d.conf)}</td><td>${isV(d.a)?'Yes':'Not yet'}</td></tr>`).join('');
   const go=e=>{const r=e.target.closest('tr[data-a]');if(r){show(r.dataset.a);document.getElementById('map').scrollIntoView()}};
   t.onclick=go;t.onkeydown=e=>{if(e.key==='Enter')go(e)};
 }
@@ -253,8 +259,8 @@ ${city}, ${d.s}`;
   document.getElementById('ltext').value=t;
 }
 function fed(F){document.getElementById('fed').innerHTML=F.map(f=>`<details><summary>${esc(f.rule)}</summary><p>${esc(f.text)}</p><p class="src">${link(f.url,'read the source')}</p></details>`).join('')}
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json())]).then(([d,f])=>{
-  D=d;D.forEach(x=>BY[x.a]=x);
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json()),fetch('verified.json').then(r=>r.json()).catch(()=>({states:{}}))]).then(([d,f,v])=>{
+  V=v&&v.states?v:{states:{}};D=d;D.forEach(x=>BY[x.a]=x);
   const opts=[...D].sort((a,b)=>a.s.localeCompare(b.s)).map(x=>`<option value="${x.a}">${esc(x.s)}</option>`).join('');
   document.getElementById('sel').innerHTML=opts;document.getElementById('lsel').innerHTML=opts;
   figs();tiles();charts();rank();fed(f);

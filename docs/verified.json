@@ -1,0 +1,261 @@
+{
+ "_how": "To mark a state as checked by a person, set verified to true and fill in by (a name, only if the reviewer agreed to be named) and date (YYYY-MM-DD). Set contact_email to the address that confirmations should go to.",
+ "contact_email": "",
+ "states": {
+  "AK": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "AL": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "AR": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "AZ": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "CA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "CO": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "CT": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "DC": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "DE": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "FL": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "GA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "HI": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "IA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "ID": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "IL": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "IN": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "KS": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "KY": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "LA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MD": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "ME": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MI": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MN": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MO": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MS": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "MT": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NC": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "ND": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NE": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NH": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NJ": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NM": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NV": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "NY": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "OH": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "OK": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "OR": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "PA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "RI": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "SC": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "SD": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "TN": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "TX": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "UT": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "VA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "VT": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "WA": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "WI": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "WV": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  },
+  "WY": {
+   "verified": false,
+   "by": "",
+   "date": ""
+  }
+ }
+}

@@ -29,11 +29,15 @@ Ways to help:
 
 To send a correction, [open a legal review issue](https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=legal-review.md), or open a pull request that edits the state’s JSON file. Please include the statute or case, its pinpoint, and a link to the page you read.
 
+### Verified by a human
+
+Each state shows a “Verified by a human” mark once a person has checked its entry and confirmed it. The page has a “Confirm it” link on every state that isn’t verified yet: it opens an email (or, until an address is set, a GitHub issue) asking for your name, your background, the statutes you checked and whether the entry is right. After reading the confirmation, the maintainer flips the switch in `docs/verified.json`. Your name appears on the map only if you say it may.
+
 ## Repository layout
 
 | Path | What it is |
 |---|---|
-| `docs/` | The map page (`index.html`) and the data it reads. Static: no build step, no server code. |
+| `docs/` | The map page (`index.html`), the data it reads, and `verified.json`, which records which states a person has confirmed. Static: no build step, no server code. |
 | `research/` | One JSON file per jurisdiction with the statute text summarized, citations, links and a confidence rating, plus `SPEC.md`, the research brief each file follows. |
 | `build/derive.py` | Turns `research/*.json` into `build/rows.json`: the youngest binding age, routes and the welcome score. |
 | `build/xlsx.py` | Builds the workbook from `rows.json`, `federal.json` and `method.txt`. Needs `openpyxl`. |
