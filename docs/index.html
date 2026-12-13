@@ -56,7 +56,7 @@ th{color:var(--mut);font-weight:500}tbody tr{cursor:pointer}tbody tr:hover{backg
 .scroll{overflow-x:auto;max-height:620px;overflow-y:auto}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
 .checks label{display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-size:15px}.checks input{min-height:22px;width:22px;flex:none;margin-top:2px}
-.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0;align-items:end}.fields .contact{grid-column:1/-1;margin:0}.fields .contact:empty{display:none}
 .fields label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
 textarea{width:100%;min-height:420px;line-height:1.5}
 .note{font-size:14px;color:var(--mut)}
@@ -69,7 +69,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 </head><body><main>
 <h1>Any child can be paid a grant through a parent. Only some states let a teenager sign for it.</h1>
 <p class="lede">No US state sets a minimum age for receiving grant money. What differs is how young someone can hold the money and sign an agreement that binds them. This map shows that age for all 50 states and DC, the laws behind it, and the changes that would lower it.</p>
-<div class="cta" role="region" aria-label="Help check this map"><p><b>Know state law?</b> This map was built quickly from statute text and needs lawyers, law students and law librarians to check it.</p><a class="btn" href="#review">Help verify a state</a><a class="btn alt" href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=confirm-state.md">Confirm a state on GitHub</a></div>
+<div class="cta" role="region" aria-label="Write to your legislator"><p><b>Improve grantmaking in your state.</b> In most states a teenager can’t sign a grant agreement for their own project, so funders turn them away. A short letter to your legislator can change that.</p><a class="btn" href="#letter">Write to Your Legislator</a><a class="btn alt" href="#review">Help verify a state</a></div>
 <nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#unlock">What it could unlock</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
 <div class="figs" id="figs"></div>
 
