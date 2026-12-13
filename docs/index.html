@@ -69,7 +69,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 </head><body><main>
 <h1>Any child can be paid a grant through a parent. Only some states let a teenager sign for it.</h1>
 <p class="lede">No US state sets a minimum age for receiving grant money. What differs is how young someone can hold the money and sign an agreement that binds them. This map shows that age for all 50 states and DC, the laws behind it, and the changes that would lower it.</p>
-<div class="cta" role="region" aria-label="Write to your legislator"><p><b>Improve grantmaking in your state.</b> In most states a teenager can’t sign a grant agreement for their own project, so funders turn them away. A short letter to your legislator can change that.</p><a class="btn" href="#letter">Write to Your Legislator</a><a class="btn alt" href="#review">Help verify a state</a></div>
+<div class="cta" role="region" aria-label="Write to your legislator"><p><b>Improve grantmaking in your state.</b> In most states a teenager can’t sign a grant agreement for their own project, so funders turn them away. A short letter to your legislator can change that. Across all states, the change could unlock up to about <b id="ctahi">$85,000,000</b> a year for young people’s projects (<a href="#unlock">central estimate about <span id="ctac">$5,300,000</span></a>).</p><a class="btn" href="#letter">Write to Your Legislator</a><a class="btn alt" href="#review">Help verify a state</a></div>
 <nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#unlock">What it could unlock</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
 <div class="figs" id="figs"></div>
 
@@ -116,8 +116,8 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <label>Your town or city<input id="lcity" placeholder="Your town"></label>
 <label>You are writing as<select id="lrole"><option value="resident">a resident</option><option value="parent">a parent</option><option value="teacher">a teacher or coach</option><option value="student">a student</option><option value="funder">someone who funds young people’s projects</option></select></label>
 </div>
-<label class="cmp"><input type="checkbox" id="lmon"><span>Add a rough estimate of the money these changes could bring young people in the state</span></label>
-<label class="cmp"><input type="checkbox" id="lcmp"><span>Add how many other states already do what I’m asking, with examples</span></label>
+<label class="cmp"><input type="checkbox" id="lmon" checked><span>Add a rough estimate of the money these changes could bring young people in the state</span></label>
+<label class="cmp"><input type="checkbox" id="lcmp" checked><span>Add how many other states already do what I’m asking, with examples</span></label>
 <div class="checks" id="asks"></div>
 </div>
 <div><textarea id="ltext" aria-label="Letter text"></textarea>
@@ -317,7 +317,7 @@ ${city}, ${d.s}`;
 }
 function fed(F){document.getElementById('fed').innerHTML=F.map(f=>`<details><summary>${esc(f.rule)}</summary><p>${esc(f.text)}</p><p class="src">${link(f.url,'read the source')}</p></details>`).join('')}
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json()),fetch('verified.json').then(r=>r.json()).catch(()=>({states:{}})),fetch('legislators.json').then(r=>r.json()).catch(()=>({states:{}})),fetch('unlock.json').then(r=>r.json()).catch(()=>({states:{}}))]).then(([d,f,v,l,u])=>{
-  U=u&&u.states?u:{states:{}};if(U.national){document.getElementById('unc').textContent=money(U.national.central);document.getElementById('unr').textContent=`${money(U.national.low)} to ${money(U.national.high)}`}
+  U=u&&u.states?u:{states:{}};if(U.national){document.getElementById('unc').textContent=money(U.national.central);document.getElementById('unr').textContent=`${money(U.national.low)} to ${money(U.national.high)}`;document.getElementById('ctahi').textContent=money(U.national.high);document.getElementById('ctac').textContent=money(U.national.central)}
   L=l&&l.states?l:{states:{}};
   V=v&&v.states?v:{states:{}};D=d;D.forEach(x=>BY[x.a]=x);
   const opts=[...D].sort((a,b)=>a.s.localeCompare(b.s)).map(x=>`<option value="${x.a}">${esc(x.s)}</option>`).join('');
