@@ -126,21 +126,6 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 </div>
 </section>
 
-<section id="unlock">
-<h2>How much money could these changes unlock?</h2>
-<p>A rough estimate, not a forecast. If every state let 14- to 17-year-olds sign their own project grant agreements with a parent’s consent, the extra money reaching them each year might be around <b id="unc"></b>, with a plausible range of <span id="unr"></span>.</p>
-<p class="note">Only the population figures are measured. Everything else is an assumption, shown here so you can disagree with it. The range is wide because nobody tracks how much youth grant money is held back by state law rather than by funders’ own rules.</p>
-<div class="scroll"><table><thead><tr><th>Step</th><th>Low</th><th>Central</th><th>High</th><th>Basis</th></tr></thead><tbody>
-<tr><td>Young people aged 14 to 17</td><td colspan="3">about 16 million (four-eighteenths of each state’s under-18 population)</td><td><a href="https://files.hawaii.gov/dbedt/census/popestimate/2024/state-pop/SCPRC-EST2024-18+POP.pdf">Census Bureau, July 1, 2024</a></td></tr>
-<tr><td>Share doing a project a funder could back</td><td>0.5%</td><td>1%</td><td>2%</td><td>Assumption. FIRST Robotics Competition alone had 2,936 US teams and about 25 students a team in 2025, roughly 0.45% of this age group (<a href="https://firstinspires.org/sites/default/files/pressroom_pdfs/FIRST-FRC25-SeasonFacts.pdf">FIRST season facts</a>).</td></tr>
-<tr><td>Share of those who would win a grant</td><td>5%</td><td>10%</td><td>20%</td><td>Assumption</td></tr>
-<tr><td>Average grant</td><td>$500</td><td>$1,500</td><td>$3,000</td><td>Assumption: project grants of a few hundred to a few thousand dollars</td></tr>
-<tr><td>Share of the shortfall caused by state law, not funders’ own rules</td><td>10%</td><td>25%</td><td>50%</td><td>Assumption. Payment platforms and funder terms often require 18 whatever state law says.</td></tr>
-<tr><td>Already partly open</td><td colspan="3">counted at half where a court can approve an agreement below 16 (CA, IN, KS, MS, OK, TN), a quarter where a business statute already binds minors (GA, LA)</td><td>This map’s data</td></tr>
-</tbody></table></div>
-<p class="note">The honest reading: state law is probably a smaller lever than funders’ own age rules. The case for these changes is that they are cheap, remove a reason funders give for saying no, and cost the state nothing. The figure for each state is in its profile, and the letter can include it. The calculation is in <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/blob/main/build/unlock.py">build/unlock.py</a>.</p>
-</section>
-
 <section id="federal">
 <h2>Federal rules that apply in every state</h2>
 <div id="fed"></div>
@@ -161,6 +146,18 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <p>Research was done on December 13, 2026 by reading state code pages: official legislature sites first, then Justia, FindLaw, LII or similar statute pages. Every link is a page that was opened and read. High means the statute text was read; medium means partial text, an official guide, or a section not fully confirmed; low means not verified, with no link. A state’s overall confidence is the lowest of its five main fields.</p>
 <p>Known gaps: LLC rules were not researched. Contract-exception lists are incomplete for Wisconsin, West Virginia and Wyoming. California’s nonprofit director rule, Mississippi’s nonprofit act, and the DC and Wyoming bank statutes were not verified. Louisiana’s UTMA age of 22 and Mississippi’s UTMA age of 18 come from the text read but are unusual, so verify them before relying on them. Funder terms, payment platforms (many require users to be 18), school-board policy and child-labor rules are outside this map. This is research, not legal advice for any particular grant.</p>
 <p>The same data, with a state drop-down, is in the Excel workbook that comes with this page.</p></details>
+<h3 id="unlock">How much money could these changes unlock?</h3>
+<p>A rough estimate, not a forecast. If every state let 14- to 17-year-olds sign their own project grant agreements with a parent’s consent, the extra money reaching them each year might be around <b id="unc"></b>, with a plausible range of <span id="unr"></span>.</p>
+<p class="note">Only the population figures are measured. Everything else is an assumption, shown here so you can disagree with it. The range is wide because nobody tracks how much youth grant money is held back by state law rather than by funders’ own rules.</p>
+<div class="scroll"><table><thead><tr><th>Step</th><th>Low</th><th>Central</th><th>High</th><th>Basis</th></tr></thead><tbody>
+<tr><td>Young people aged 14 to 17</td><td colspan="3">about 16 million (four-eighteenths of each state’s under-18 population)</td><td><a href="https://files.hawaii.gov/dbedt/census/popestimate/2024/state-pop/SCPRC-EST2024-18+POP.pdf">Census Bureau, July 1, 2024</a></td></tr>
+<tr><td>Share doing a project a funder could back</td><td>0.5%</td><td>1%</td><td>2%</td><td>Assumption. FIRST Robotics Competition alone had 2,936 US teams and about 25 students a team in 2025, roughly 0.45% of this age group (<a href="https://firstinspires.org/sites/default/files/pressroom_pdfs/FIRST-FRC25-SeasonFacts.pdf">FIRST season facts</a>).</td></tr>
+<tr><td>Share of those who would win a grant</td><td>5%</td><td>10%</td><td>20%</td><td>Assumption</td></tr>
+<tr><td>Average grant</td><td>$500</td><td>$1,500</td><td>$3,000</td><td>Assumption: project grants of a few hundred to a few thousand dollars</td></tr>
+<tr><td>Share of the shortfall caused by state law, not funders’ own rules</td><td>10%</td><td>25%</td><td>50%</td><td>Assumption. Payment platforms and funder terms often require 18 whatever state law says.</td></tr>
+<tr><td>Already partly open</td><td colspan="3">counted at half where a court can approve an agreement below 16 (CA, IN, KS, MS, OK, TN), a quarter where a business statute already binds minors (GA, LA)</td><td>This map’s data</td></tr>
+</tbody></table></div>
+<p class="note">The honest reading: state law is probably a smaller lever than funders’ own age rules. The case for these changes is that they are cheap, remove a reason funders give for saying no, and cost the state nothing. The figure for each state is in its profile, and the letter can include it. The calculation is in <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/blob/main/build/unlock.py">build/unlock.py</a>.</p>
 </section>
 <section id="review" aria-labelledby="review-h">
 <h2 id="review-h">Call for legal reviewers</h2>
@@ -168,7 +165,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <p><a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=legal-review.md">Send a correction</a> with the statute or case, its pinpoint and a link to the page you read, or <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money">edit the state’s file on GitHub</a>.</p>
 <p>If you’ve checked a state and it’s right, use the “Confirm it on GitHub” link on that state to leave a message there. Once the confirmation is read, the state gets a “Verified by a human” mark, with your name only if you say it may appear.</p>
 </section>
-<footer class="note">Code and data released under the <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/blob/main/LICENSE">MIT License</a>.</footer>
+<footer class="note">Code and data released under the <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/blob/main/LICENSE">MIT License</a>. This project is being pitched at Mangrove’s <a href="https://mangrove.one/hackathon/grantmaking-50x">Grantmaking 50x hackathon</a>.</footer>
 </main>
 <script>
 {
