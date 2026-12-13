@@ -1,0 +1,19 @@
+{
+ "state": "Delaware", "abbr": "DE",
+ "age_of_majority": {"age": 18, "note": "A person 18 or older “shall be deemed to be of full legal age for all purposes whatsoever,” with the rights and obligations formerly attaching at 21 unless otherwise provided.", "cite": "1 Del. C. § 701", "url": "https://delcode.delaware.gov/title1/c007/index.html", "confidence": "high"},
+ "contracts": {"note": "Common-law voidability of minors’ contracts (disaffirmable; necessaries excepted). No general ratification/misrepresentation statute located; not verified.", "cite": "common law", "url": null, "confidence": "low"},
+ "contract_exceptions": [
+  {"what": "Banks may receive deposits from or in the name of any minor (institution may refuse)", "min_age": null, "cite": "5 Del. C. § 920", "url": "https://delcode.delaware.gov/title5/c009/sc01/index.html", "confidence": "high"}
+ ],
+ "bank_account": {"note": "“Any bank, savings bank, savings institution or trust company may receive money on deposit from or in the name of any minor”; the institution keeps “the right to refuse any deposit offered by or in the name of a minor.” No age floor. Whether the minor may withdraw alone was not confirmed in the text summarized.", "cite": "5 Del. C. § 920", "url": "https://delcode.delaware.gov/title5/c009/sc01/index.html", "confidence": "high"},
+ "utma": {"enacted": true, "termination_age_default": 21, "termination_range": "21 for gifts/wills/trusts (§§ 4504, 4505); 18 for fiduciary/obligor transfers (§§ 4506, 4507); no transferor option to extend found in § 4520", "cite": "12 Del. C. § 4520", "url": "https://delcode.delaware.gov/title12/c045/index.html", "confidence": "high"},
+ "emancipation": {"statute": false, "min_age": null, "note": "No general court-petition emancipation statute was located; emancipation appears to be a common-law status (marriage, military, self-support). Not verified — search budget exhausted before confirming.", "cite": null, "url": null, "confidence": "low"},
+ "nonprofit_directors": {"min_age": null, "note": "Delaware nonstock corporations are formed under the General Corporation Law. Incorporators: “Any person, partnership, association or corporation, singly or jointly with others” (§ 101(a)) — no age. Directors: board members must each “be a natural person”; “The certificate of incorporation or bylaws may prescribe other qualifications for directors” (§ 141(b)); § 141(j) applies the section to nonstock corporations unless the certificate provides otherwise. No statutory age.", "cite": "8 Del. C. §§ 101(a), 141(b), 141(j)", "url": "https://delcode.delaware.gov/title8/c001/sc04/index.html", "confidence": "high"},
+ "llc": {"note": "No age rule for LLC members/organizers located (Delaware LLC Act, 6 Del. C. ch. 18, not read); a minor’s assent to an LLC agreement would be subject to common-law voidability. Not verified.", "cite": "6 Del. C. ch. 18 (not read)", "url": null, "confidence": "low"},
+ "amendable": [
+  {"cite": "5 Del. C. § 920", "url": "https://delcode.delaware.gov/title5/c009/sc01/index.html", "proposal": "Add that deposits by a minor 14+ may be withdrawn by the minor and that the minor’s receipt discharges the institution, and that a payor of a grant or prize into such account is discharged."},
+  {"cite": "13 Del. C. (no emancipation statute)", "url": null, "proposal": "Enact a Family Court petition for emancipation or limited contract capacity at 16 (self-managing finances), covering grant and project agreements."}
+ ],
+ "notes": "Delaware’s corporate statute lets “any person” incorporate and imposes no director age, so a minor-led nonprofit is formally possible. No emancipation statute found.",
+ "welcome_points": "Mixed: easy entity formation with no age bars and minors may hold deposits, but no statutory emancipation route was found and grant contracts remain voidable until 18."
+}

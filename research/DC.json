@@ -1,0 +1,17 @@
+{
+ "state": "District of Columbia", "abbr": "DC",
+ "age_of_majority": {"age": 18, "note": "“the age of majority in the District of Columbia shall be 18 years of age,” overriding contrary common or other law; child-support rights unaffected.", "cite": "D.C. Code § 46-101", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/46-101", "confidence": "high"},
+ "contracts": {"note": "Common-law voidability of minors’ contracts (disaffirmable; necessaries excepted). No general ratification/misrepresentation statute located; not verified.", "cite": "common law", "url": null, "confidence": "low"},
+ "contract_exceptions": [],
+ "bank_account": {"note": "No D.C. Code section on deposits by or payment to minors was found in the Title 26 chapter listings checked (Ch. 8 covers joint and trust accounts only). Not verified; search budget was exhausted before a fuller check.", "cite": null, "url": null, "confidence": "low"},
+ "utma": {"enacted": true, "termination_age_default": 18, "termination_range": "Default 18; for gifts/will/trust transfers (§§ 21-304, 21-305) transferor may opt for 21 by adding “(21)” after the act’s name (§ 21-309(d)); 18 for fiduciary/obligor transfers (§§ 21-306, 21-307)", "cite": "D.C. Code §§ 21-320, 21-309(d)", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/21-320", "confidence": "high"},
+ "emancipation": {"statute": false, "min_age": null, "note": "No court-petition emancipation statute located; emancipation is treated as a common-law status (marriage, military, self-support). Not verified.", "cite": null, "url": null, "confidence": "low"},
+ "nonprofit_directors": {"min_age": null, "note": "“A director of a nonprofit corporation shall be an individual. The articles of incorporation or bylaws may prescribe other qualifications for directors.” No age. Incorporators: “One or more persons may act as the incorporators of a nonprofit corporation” — no age (§ 29-402.01).", "cite": "D.C. Code §§ 29-406.02, 29-402.01", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-406.02", "confidence": "high"},
+ "llc": {"note": "No age rule for LLC members/organizers located (D.C. Code ch. 29-8, not read); operating agreement subject to minors’ voidability. Not verified.", "cite": "D.C. Code tit. 29, ch. 8 (not read)", "url": null, "confidence": "low"},
+ "amendable": [
+  {"cite": "D.C. Code § 46-101", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/46-101", "proposal": "Add a subsection: minors 16+ may enter binding grant, prize, fellowship, and research-project agreements, not disaffirmable for minority, and may receive and control the proceeds."},
+  {"cite": "D.C. Code tit. 26 (no minors’ deposit statute found)", "url": null, "proposal": "Enact a minors’ deposit-account statute (any age; minor may withdraw at 14+; payment to the minor discharges the bank) on the model of Ariz. Rev. Stat. § 6-234."}
+ ],
+ "notes": "UTMA custodianship ends at 18 by default (21 only if the transferor opts in), so custodial grant funds reach a young person earlier than in most states. No statutory emancipation and no minors’ bank-deposit statute found.",
+ "welcome_points": "Somewhat welcoming: no age bars on nonprofit incorporators or directors, and UTMA funds pass at 18, but no emancipation route or minors’ deposit statute was found, so under-18s depend on a custodian."
+}

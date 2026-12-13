@@ -1,0 +1,94 @@
+{
+ "state": "Nevada",
+ "abbr": "NV",
+ "age_of_majority": {
+  "age": 18,
+  "note": "Persons 18+ with no legal disability, and persons emancipated under NRS 129.080–129.140, are “capable of entering into any contract” and are of lawful age.",
+  "cite": "NRS 129.010",
+  "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+  "confidence": "high"
+ },
+ "contracts": {
+  "note": "No general codified voidability statute found in ch. 129; common-law rule that unemancipated minors’ contracts are voidable applies (not verified). NRS 129.010 confers full contract capacity at 18 or on emancipation.",
+  "cite": "NRS 129.010; common law (not verified)",
+  "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+  "confidence": "medium"
+ },
+ "contract_exceptions": [
+  {
+   "what": "Bank/credit union accounts and safe-deposit leases: institution liable to minor “as if such minors were of full age”",
+   "min_age": null,
+   "cite": "NRS 663.065",
+   "url": "https://nevada.public.law/statutes/nrs_663.065",
+   "confidence": "high"
+  },
+  {
+   "what": "Emancipated minor (16+) bound by “contractual obligations of any kind”; obligations enforceable by and against the minor",
+   "min_age": 16,
+   "cite": "NRS 129.130(3)",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+   "confidence": "high"
+  },
+  {
+   "what": "Minority disability removed for Servicemen’s Readjustment Act (VA) guaranteed loans",
+   "min_age": null,
+   "cite": "NRS 129.020",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+   "confidence": "high"
+  }
+ ],
+ "bank_account": {
+  "note": "When a minor makes a deposit, the bank/credit union may pay the minor and “the receipt of such minor … is valid”; may open accounts in a minor’s name (or jointly among minors) with liability “as if such minors were of full age”; may lease safe-deposit boxes to minors. No age floor.",
+  "cite": "NRS 663.065",
+  "url": "https://nevada.public.law/statutes/nrs_663.065",
+  "confidence": "high"
+ },
+ "utma": {
+  "enacted": true,
+  "termination_age_default": 18,
+  "termination_range": "Default 18 (NRS 167.095); transferor may delay under NRS 167.034: up to 21 for irrevocable gifts, up to 25 for will/trust/nomination transfers and exercise of a power of appointment. Minor 14+ may petition for a custodian accounting (NRS 167.090).",
+  "cite": "NRS 167.095; NRS 167.034",
+  "url": "https://www.leg.state.nv.us/NRS/NRS-167.html",
+  "confidence": "high"
+ },
+ "emancipation": {
+  "statute": true,
+  "min_age": 16,
+  "note": "Minor “at least 16 years of age, who is married or living apart from his or her parents or legal guardian” petitions juvenile court; must show self-management of finances, school attendance, parental consent/acquiescence; court discretion (NRS 129.120). Decree removes disabilities incl. “contractual obligations of any kind.”",
+  "cite": "NRS 129.080–129.140",
+  "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+  "confidence": "high"
+ },
+ "nonprofit_directors": {
+  "min_age": 18,
+  "note": "“Every corporation must be managed by a board of directors or trustees, all of whom must be at least 18 years of age.” Incorporators: “One or more natural persons may associate to establish a corporation” (NRS 82.081), no stated age.",
+  "cite": "NRS 82.196; NRS 82.081",
+  "url": "https://www.leg.state.nv.us/NRS/NRS-082.html",
+  "confidence": "high"
+ },
+ "llc": {
+  "note": "Not verified. No known age rule for LLC members/organizers in NRS ch. 86; a minor member’s operating agreement would be voidable at common law absent emancipation.",
+  "cite": "NRS ch. 86 (not verified)",
+  "url": null,
+  "confidence": "low"
+ },
+ "amendable": [
+  {
+   "cite": "NRS 82.196",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-082.html",
+   "proposal": "Lower the director age floor to 16 (or allow up to one-third of directors to be 14–17 as non-voting or voting youth directors), so a teen can sit on the board of a nonprofit that receives funds for their project."
+  },
+  {
+   "cite": "NRS 129.010",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+   "proposal": "Add that a minor 14+ has capacity to enter grant, prize, and research-funding agreements for the minor’s own project with written parental consent, and may not disaffirm them."
+  },
+  {
+   "cite": "NRS 129.080",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-129.html",
+   "proposal": "Create a partial (contract-only) emancipation for minors 16+ living with parents, with parental consent, limited to business/project contracts."
+  }
+ ],
+ "notes": "Distinctive: Nevada is one of few states whose nonprofit act sets an express 18+ age floor for all directors (NRS 82.196). Bank statute treats minors as of full age for deposit accounts. UTMA default ends at 18, extendable to 25 for will/trust transfers.",
+ "welcome_points": "Mixed: easy any-age bank accounts and a 16+ emancipation route, but a statutory 18+ director requirement blocks teens from running their own nonprofit vehicle, and non-emancipated minors’ grant agreements remain voidable."
+}

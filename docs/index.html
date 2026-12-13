@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How young can you get a grant?</title>
+<meta name="claude:search" content="A 50-state legal map of how young a person can receive and control grant or prize money for their own project in the United States. Pick a state on a colour-coded tile map to see its rules, sources and suggested law changes, compare states in bar charts and a ranking, and draft a letter to a state legislator. Also called a youth grant eligibility map or minors’ contract capacity atlas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#121d45;--bg3:#1a2757;--ink:#eef1ff;--mut:#aab3d9;--line:#2a3870;--acc:#f7e463;
+--c0:#3b4fd8;--c14:#4fc1c6;--c16:#f7e463;--c17:#f29a45;--c18:#e8452c}
+:root[data-theme=light]{color-scheme:light;--bg:#0b1433}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,5vw,50px);max-width:20ch}
+h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:8px}
+h3{font-size:19px;font-weight:800;margin:18px 0 6px}
+a{color:#9fd8ff}
+main{max-width:1240px;margin:0 auto;padding:24px 18px 60px}
+section{padding:34px 0;border-top:1px solid var(--line)}
+p{max-width:70ch}
+.lede{font-size:18px;color:var(--mut);margin:14px 0 0}
+.nav{display:flex;gap:16px;overflow-x:auto;padding:10px 0 4px;font-size:15px}
+.nav a{flex:none;color:var(--mut);text-decoration:none}.nav a:hover{color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:22px 0 6px}
+.fig b{display:block;font:800 40px/1 "Red Hat Display";color:var(--acc)}.fig span{color:var(--mut);font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:18px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.map{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.t{aspect-ratio:1;border:0;border-radius:6px;font:800 clamp(10px,1.4vw,15px)/1 "Red Hat Display";cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#0b1433;padding:0}
+.t small{font:500 clamp(9px,1.1vw,12px)/1 "Red Hat Text"}
+.t.blue{color:#fff}.t:focus-visible{outline:3px solid #fff;outline-offset:2px}.t.sel{outline:3px solid #fff;outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 0;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.panel{background:var(--bg2);border-radius:12px;padding:18px}
+select,input,textarea,button{font:16px "Red Hat Text",sans-serif;color:var(--ink);background:var(--bg3);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+button{cursor:pointer;background:var(--acc);color:#0b1433;font-weight:700;border:0}
+.pick{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.big{font:800 30px/1.1 "Red Hat Display";margin:12px 0 4px}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;margin:10px 0;font-size:15px}
+.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:700;text-align:end}
+.badge{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;font-weight:700;vertical-align:1px}
+.high{background:#1f6b4a;color:#e7fff2}.medium{background:#7a5a12;color:#fff6dc}.low{background:#7a2318;color:#ffe9e4}
+.src{font-size:14px;color:var(--mut);margin:4px 0 0}
+details{background:var(--bg2);border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+ul{padding-left:20px}li{margin:6px 0}
+.bars{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2.2em;gap:8px;align-items:center;font-size:14px;margin:5px 0}
+.bar .tr{height:22px;background:var(--bg3);border-radius:4px;overflow:hidden}
+.bar .fl{height:100%;border-radius:0 4px 4px 0}
+.bar b{text-align:end}
+.cond{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,38%) 2.2em;gap:10px;align-items:center;font-size:15px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:start;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500}tbody tr{cursor:pointer}tbody tr:hover{background:var(--bg2)}
+.scroll{overflow-x:auto;max-height:620px;overflow-y:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.checks label{display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-size:15px}.checks input{min-height:22px;width:22px;flex:none;margin-top:2px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0}
+.fields label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+textarea{width:100%;min-height:420px;line-height:1.5}
+.note{font-size:14px;color:var(--mut)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body><main>
+<h1>Any child can be paid a grant through a parent. Only some states let a teenager sign for it.</h1>
+<p class="lede">No US state sets a minimum age for receiving grant money. What differs is how young someone can hold the money and sign an agreement that binds them. This map shows that age for all 50 states and DC, the laws behind it, and the changes that would lower it.</p>
+<nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
+<div class="figs" id="figs"></div>
+
+<section id="map" style="border:0;padding-top:10px">
+<div class="hero">
+<div>
+<h2>Youngest age to sign a grant agreement they can’t undo</h2>
+<div class="map" id="tiles" role="group" aria-label="Tile map of US states"></div>
+<div class="legend" id="legend"></div>
+<p class="note">Through a parent or a UTMA custodian, every state allows any age. Tap a state for its profile.</p>
+</div>
+<div class="panel" id="profile" aria-live="polite">
+<div class="pick"><label for="sel" class="note">State</label><select id="sel"></select></div>
+<div id="prof"></div>
+</div>
+</div>
+</section>
+
+<section id="charts">
+<h2>How states compare</h2>
+<p class="note">Number of states (of 51, including DC) at each age, for each way a young person can receive money.</p>
+<div class="bars" id="bars"></div>
+<h3>Conditions states put on funding a young person</h3>
+<div id="conds"></div>
+</section>
+
+<section id="ranking">
+<h2>Most and least welcoming states</h2>
+<p class="note">Welcome score combines the youngest binding age, bank-account rules, when UTMA money is handed over, and nonprofit board rules. Weights are in the method notes. Tap a row to open the state.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>#</th><th>State</th><th>Score</th><th>Binding age</th><th>Own bank account</th><th>UTMA at</th><th>Confidence</th></tr></thead><tbody id="rank"></tbody></table></div>
+</section>
+
+<section id="letter">
+<h2>Draft a letter to your state legislator</h2>
+<p>Pick a state and the asks, fill in your details, and copy the letter. Nothing is sent from this page. To find who represents you, use <a href="https://pluralpolicy.com/find-your-legislator/">Plural’s legislator finder</a>.</p>
+<div class="two">
+<div>
+<div class="fields">
+<label>State<select id="lsel"></select></label>
+<label>Legislator’s title and name<input id="lname" placeholder="Representative Jane Doe"></label>
+<label>Your name<input id="lme" placeholder="Your name"></label>
+<label>Your town or city<input id="lcity" placeholder="Your town"></label>
+<label>You are writing as<select id="lrole"><option value="resident">a resident</option><option value="parent">a parent</option><option value="teacher">a teacher or coach</option><option value="student">a student</option><option value="funder">someone who funds young people’s projects</option></select></label>
+</div>
+<div class="checks" id="asks"></div>
+</div>
+<div><textarea id="ltext" aria-label="Letter text"></textarea>
+<div class="pick" style="margin-top:10px"><button id="copy" type="button">Copy letter</button><span id="copied" class="note"></span></div></div>
+</div>
+</section>
+
+<section id="federal">
+<h2>Federal rules that apply in every state</h2>
+<div id="fed"></div>
+</section>
+
+<section id="method">
+<h2>How this was built</h2>
+<details open><summary>What “youngest age” means</summary>
+<p>Every state lets a parent or a custodian under the Uniform Transfers to Minors Act (UTMA) receive money for a child of any age. The map instead shows the lowest age at which state law gives a young person a route to an agreement they can’t later undo because of their age: the age of majority, a statute letting 18-year-olds contract, court emancipation or removal of disabilities (sometimes for one specific act), or a statute that binds minors to business-purpose contracts. Emancipation is a heavy route (a court petition, often proof of self-support), so 16 is a legal floor, not a practical one. “Any age” means a route with no age floor in the section read: a court order for a specific act (IN, KS, MS, OK, TN) or a business statute (GA with a parent’s permission, LA). Courts may still refuse.</p></details>
+<details><summary>Welcome score</summary><ul>
+<li>Binding-agreement route: business statute at any age 30 points; court order at any age 28; age 14, 25; 16, 20; 17, 12; 18, 5.</li>
+<li>Own bank account by statute: any age 15; medium confidence 10; Georgia 16+ 12; only with an adult on the account 3.</li>
+<li>UTMA money handed over at 18, 10; at 21, 5; later, 3.</li>
+<li>Nonprofit: no age floor for directors or incorporators 15; incorporators must be 18+ 10; directors 18+ with a youth exception (FL, NY) 6; Pennsylvania advisory-only 2; directors 18+ 0.</li>
+<li>Bonuses of 3 to 5 for Maine’s scientific and literary capacity at 16, South Dakota’s rule that contracts made at 16+ can be undone only by giving the money back, Virginia’s minor-trader rule, Iowa’s business-as-adult rule, states where one new statute would make youth grant agreements binding (ID, MT, ND, OK, SD), and states with a court-approval process for minors’ creative or athletic contracts that could be extended to grants (CA, FL, IL, KS, NC, NY, TX). Penalties for majority at 19 (−2) or 21 (−5). Raw points are rescaled to 0–100.</li>
+<li>The weights are judgment calls. Changing them moves the middle of the ranking; the top and bottom stay put.</li></ul></details>
+<details><summary>Sources, confidence and gaps</summary>
+<p>Research was done on December 13, 2026 by reading state code pages: official legislature sites first, then Justia, FindLaw, LII or similar statute pages. Every link is a page that was opened and read. High means the statute text was read; medium means partial text, an official guide, or a section not fully confirmed; low means not verified, with no link. A state’s overall confidence is the lowest of its five main fields.</p>
+<p>Known gaps: LLC rules were not researched. Contract-exception lists are incomplete for Wisconsin, West Virginia and Wyoming. California’s nonprofit director rule, Mississippi’s nonprofit act, and the DC and Wyoming bank statutes were not verified. Louisiana’s UTMA age of 22 and Mississippi’s UTMA age of 18 come from the text read but are unusual, so verify them before relying on them. Funder terms, payment platforms (many require users to be 18), school-board policy and child-labor rules are outside this map. This is research, not legal advice for any particular grant.</p>
+<p>The same data, with a state drop-down, is in the Excel workbook that comes with this page.</p></details>
+</section>
+</main>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link=(u,t)=>u&&/^https:\/\//.test(u)?`<a href="${esc(u)}">${esc(t||'source')}</a>`:'<span class="note">no source verified</span>';
+const badge=c=>c?`<span class="badge ${esc(c)}">${esc(c)}</span>`:'';
+const POS={AK:[0,0],ME:[11,0],VT:[10,1],NH:[11,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],IL:[6,2],WI:[7,2],MI:[8,2],NY:[9,2],RI:[10,2],MA:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IN:[6,3],OH:[7,3],PA:[8,3],NJ:[9,3],CT:[10,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
+const COL={'Any age':'var(--c0)','14':'var(--c14)','16':'var(--c16)','17':'var(--c17)','18':'var(--c18)'};
+const ORDER=['Any age','14','16','17','18'];
+let D=[],BY={},cur='CA';
+function figs(){
+  const n=k=>D.filter(d=>d.bind===k).length;
+  const f=[[D.length,'states and DC mapped'],[n('Any age')+n('14')+n('16')+n('17'),'let someone under 18 sign a binding agreement by some route'],[n('Any age'),'have a route at any age, by court order or business statute'],[n('18'),'offer no route below 18']];
+  document.getElementById('figs').innerHTML=f.map(([v,l])=>`<div class="fig"><b>${v}</b><span>${esc(l)}</span></div>`).join('');
+}
+function tiles(){
+  const g=document.getElementById('tiles');
+  g.innerHTML=D.map(d=>{const [c,r]=POS[d.a];return `<button type="button" class="t${d.bind==='Any age'?' blue':''}" data-a="${d.a}" style="grid-column:${c+1};grid-row:${r+1};background:${COL[d.bind]}" title="${esc(d.s)}: ${esc(d.bind)}" aria-label="${esc(d.s)}, ${esc(d.bind)}">${d.a}<small>${d.bind==='Any age'?'any':esc(d.bind)}</small></button>`}).join('');
+  g.onclick=e=>{const b=e.target.closest('.t');if(b)show(b.dataset.a,true)};
+  document.getElementById('legend').innerHTML=ORDER.map(k=>`<span><i style="background:${COL[k]}"></i>${k==='Any age'?'Any age (court or statute)':k} · ${D.filter(d=>d.bind===k).length}</span>`).join('');
+}
+function field(t,o,extra){return `<h3>${esc(t)} ${badge(o.confidence)}</h3>${extra?`<p style="margin:2px 0;font-weight:700">${esc(extra)}</p>`:''}<p style="margin:2px 0">${esc(o.note)}</p><p class="src">${esc(o.cite)} · ${link(o.url,'read the statute')}</p>`}
+function show(a,scroll){
+  cur=a;const d=BY[a];document.getElementById('sel').value=a;
+  document.querySelectorAll('.t').forEach(t=>t.classList.toggle('sel',t.dataset.a===a));
+  const exc=d.EXC.length?`<h3>Contracts a minor can’t undo</h3><ul>${d.EXC.map(e=>`<li>${esc(e.what)} ${badge(e.confidence)}<br><span class="src">${esc(e.cite)} · ${link(e.url,'source')}</span></li>`).join('')}</ul>`:'';
+  const amd=d.AMD.length?`<h3>Laws that could be changed</h3><ul>${d.AMD.map(x=>`<li>${esc(x.p)}<br><span class="src">${esc(x.cite)} · ${link(x.url,'current text')}</span></li>`).join('')}</ul>`:'';
+  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p>
+  <dl class="kv"><dt>Through a parent or custodian</dt><dd>Any age</dd><dt>Signs a binding agreement</dt><dd>${esc(d.bind)}</dd><dt>Own bank account</dt><dd>${esc(d.bank)}</dd><dt>UTMA money handed over at</dt><dd>${esc(d.utma)}</dd><dt>Nonprofit director</dt><dd>${esc(d.npd)}</dd><dt>Nonprofit incorporator</dt><dd>${esc(d.npi)}</dd><dt>Age of majority</dt><dd>${esc(d.aom)}</dd></dl>
+  <p style="margin:6px 0"><b>How:</b> ${esc(d.route)}</p><p class="note">${esc(d.view)}</p>
+  <details><summary>Laws and sources</summary>${field('Age of majority',d.AOM)}${field('Contracts',d.CON)}${exc}${field('Bank accounts',d.BANK)}${field('UTMA custodianship',d.UTMA)}${field('Emancipation',d.EMA,d.EMA.statute?(d.EMA.min!=null?'From age '+d.EMA.min:'No age floor stated'):'No statute found')}${field('Nonprofit boards',d.NP)}${d.notes?`<h3>Also notable</h3><p>${esc(d.notes)}</p>`:''}</details>
+  <details><summary>Suggested law changes</summary>${amd}<p><a href="#letter" data-l="${a}" id="tolet">Draft a letter for ${esc(d.s)}</a></p></details>`;
+  document.getElementById('tolet').onclick=()=>{document.getElementById('lsel').value=a;asks();};
+  if(scroll&&innerWidth<860)document.getElementById('profile').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+function barGroup(title,items){
+  const tot=D.length;
+  return `<div><h3>${esc(title)}</h3>${items.map(([lab,n,col])=>`<div class="bar" title="${esc(lab)}: ${n} states"><span>${esc(lab)}</span><div class="tr"><div class="fl" style="width:${n/tot*100}%;background:${col}"></div></div><b>${n}</b></div>`).join('')}</div>`;
+}
+function charts(){
+  const c=f=>D.filter(f).length;
+  const g=[
+   ['Paid through a parent or custodian',[['Any age',D.length,'var(--acc)']]],
+   ['Paid into their own bank account',[['Any age',c(d=>d.bank.startsWith('Any age')),'var(--acc)'],['16',c(d=>d.bank.startsWith('16')),'var(--acc)'],['Adult needed',c(d=>d.bank.startsWith('With an adult')),'var(--acc)']]],
+   ['Signs a binding grant agreement',ORDER.map(k=>[k,c(d=>d.bind===k),COL[k]])],
+   ['Controls UTMA money outright',[['18',c(d=>d.utma===18),'var(--acc)'],['21',c(d=>d.utma===21),'var(--acc)'],['22',c(d=>d.utma===22),'var(--acc)']]],
+   ['Sits on a nonprofit board',[['No floor',c(d=>d.npd.startsWith('No')),'var(--acc)'],['18, some 15–16',c(d=>/1[56]/.test(d.npd)),'var(--acc)'],['18',c(d=>!d.npd.startsWith('No')&&!/1[56]/.test(d.npd)),'var(--acc)']]],
+  ];
+  document.getElementById('bars').innerHTML=g.map(([t,i])=>barGroup(t,i)).join('');
+  const conds=[
+   ['Parent or custodian must hold the money or co-sign below the binding age',D.length],
+   ['A minor can undo the grant agreement unless an exception applies',D.length],
+   ['UTMA keeps the money from the young person past 18 by default',c(d=>d.utma>18)],
+   ['A court order is the only route to a binding agreement under 18',c(d=>/ourt|mancipation/.test(d.route)&&d.bind!=='18'&&!['GA','LA','ME','SD','IA'].includes(d.a))],
+   ['No route at all below 18',c(d=>d.bind==='18')],
+   ['Founding a nonprofit requires an incorporator 18 or older',c(d=>!d.npi.startsWith('No'))],
+   ['Nonprofit directors must be 18 or older',c(d=>!d.npd.startsWith('No'))],
+   ['An adult must be on the bank account',c(d=>d.bank.startsWith('With an adult'))],
+  ];
+  document.getElementById('conds').innerHTML=conds.map(([l,n])=>`<div class="cond" title="${n} of ${D.length}"><span>${esc(l)}</span><div class="tr" style="height:22px;background:var(--bg3);border-radius:4px;overflow:hidden"><div style="height:100%;width:${n/D.length*100}%;background:var(--acc);border-radius:0 4px 4px 0"></div></div><b style="text-align:end">${n}</b></div>`).join('');
+}
+function rank(){
+  const t=document.getElementById('rank');
+  t.innerHTML=[...D].sort((a,b)=>a.rank-b.rank).map(d=>`<tr data-a="${d.a}" tabindex="0"><td>${d.rank}</td><td>${esc(d.s)}</td><td>${d.score}</td><td>${esc(d.bind)}</td><td>${esc(d.bank)}</td><td>${esc(d.utma)}</td><td>${badge(d.conf)}</td></tr>`).join('');
+  const go=e=>{const r=e.target.closest('tr[data-a]');if(r){show(r.dataset.a);document.getElementById('map').scrollIntoView()}};
+  t.onclick=go;t.onkeydown=e=>{if(e.key==='Enter')go(e)};
+}
+function modelAsks(d){
+  const a=[];
+  a.push({id:'m1',on:true,t:`Add grant, prize and fellowship agreements for a minor’s own educational, research or creative project, signed with a parent’s or guardian’s written consent, to the contracts a minor cannot later undo because of age.`});
+  if(d.bind==='18'||d.code>=17)a.push({id:'m2',on:true,t:`Let a court approve a specific grant agreement for a minor aged 14 or older, the way many states already approve performers’ and athletes’ contracts.`});
+  if(d.bank.startsWith('With an adult')||d.bank.startsWith('16'))a.push({id:'m3',on:true,t:`Let a minor aged 14 or older open and control a deposit account in their own name to receive project funds.`});
+  if(d.utma>18)a.push({id:'m4',on:false,t:`Allow a UTMA custodian to release funds early to a minor aged 14 or older for the minor’s own educational or research project.`});
+  if(!d.npd.startsWith('No')||!d.npi.startsWith('No'))a.push({id:'m5',on:true,t:`Allow people aged 16 and older to serve as directors and incorporators of a nonprofit corporation alongside adult directors.`});
+  if(d.hook)a.push({id:'m6',on:true,t:`Pass a short statute expressly authorizing youth project grant agreements; ${d.s} law already bars minors from undoing obligations made “under the express authority” of a statute.`});
+  return a;
+}
+function asks(){
+  const d=BY[document.getElementById('lsel').value];
+  const m=modelAsks(d), s=d.AMD.map((x,i)=>({id:'s'+i,on:false,t:x.p}));
+  document.getElementById('asks').innerHTML=`<p class="note" style="margin:4px 0">Suggested asks for ${esc(d.s)}</p>`+m.map(x=>`<label><input type="checkbox" data-t="${esc(x.t)}" ${x.on?'checked':''}><span>${esc(x.t)}</span></label>`).join('')+(s.length?`<p class="note" style="margin:12px 0 4px">State-specific amendments found in the research (technical; edit before sending)</p>`+s.map(x=>`<label><input type="checkbox" data-t="${esc(x.t)}"><span>${esc(x.t)}</span></label>`).join(''):'');
+  letter();
+}
+function letter(){
+  const d=BY[document.getElementById('lsel').value];
+  const v=id=>document.getElementById(id).value.trim();
+  const who=v('lname')||'Representative or Senator [name]', me=v('lme')||'[Your name]', city=v('lcity')||'[your town]';
+  const roles={resident:'a resident of',parent:'a parent in',teacher:'a teacher and coach in',student:'a student in',funder:'someone who funds young people’s projects, writing about'};
+  const picked=[...document.querySelectorAll('#asks input:checked')].map(i=>i.dataset.t);
+  const now=d.bind==='18'?`a person under 18 can receive a grant only through a parent or a custodian, and any agreement they sign for it can be undone because of their age.`:d.bind==='Any age'?`a young person can be bound to a grant agreement only through a court order or a narrow statutory exception (${d.route}). Most funders will not go through that process, so in practice they require applicants to be 18.`:`a person under 18 can sign a binding grant agreement only after going to court, through emancipation or a similar order, from age ${d.bind}. Most funders will not ask a teenager to do that, so in practice they require applicants to be 18.`;
+  const t=`Dear ${who},
+
+I’m ${roles[v('lrole')]} ${city}, and I’m writing to ask you to sponsor or support a small change to ${d.s} law so that young people can receive and manage grant and prize money for their own research and engineering projects.
+
+Science fairs and robotics competitions such as FIRST already show that teenagers can do serious technical work. Funders, including those working on the safety of artificial intelligence, want to back that talent early, with project grants of a few hundred to a few thousand dollars. But in ${d.s}, ${now} UTMA accounts also keep the money from the young person until age ${d.utma}.
+
+Specifically, I ask you to:
+${picked.length?picked.map((p,i)=>`${i+1}. ${p}`).join('\n'):'1. [Choose at least one ask]'}
+
+These changes would keep parents involved. A parent or guardian would still consent in writing, the money would go to an account in the young person’s own name, and the rule would cover only educational, research and creative projects.
+
+I would be glad to share the research behind this letter. Thank you for your time and for your work for ${city}.
+
+Sincerely,
+${me}
+${city}, ${d.s}`;
+  document.getElementById('ltext').value=t;
+}
+function fed(F){document.getElementById('fed').innerHTML=F.map(f=>`<details><summary>${esc(f.rule)}</summary><p>${esc(f.text)}</p><p class="src">${link(f.url,'read the source')}</p></details>`).join('')}
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json())]).then(([d,f])=>{
+  D=d;D.forEach(x=>BY[x.a]=x);
+  const opts=[...D].sort((a,b)=>a.s.localeCompare(b.s)).map(x=>`<option value="${x.a}">${esc(x.s)}</option>`).join('');
+  document.getElementById('sel').innerHTML=opts;document.getElementById('lsel').innerHTML=opts;
+  figs();tiles();charts();rank();fed(f);
+  const h=location.hash.slice(1).toUpperCase();show(BY[h]?h:'CA');
+  document.getElementById('sel').onchange=e=>show(e.target.value);
+  document.getElementById('lsel').value='CA';asks();
+  document.getElementById('lsel').onchange=asks;
+  document.getElementById('asks').onchange=letter;
+  ['lname','lme','lcity','lrole'].forEach(id=>document.getElementById(id).oninput=letter);
+  document.getElementById('lrole').onchange=letter;
+  document.getElementById('copy').onclick=async()=>{const s=document.getElementById('copied');try{await navigator.clipboard.writeText(document.getElementById('ltext').value);s.textContent='Copied'}catch(e){document.getElementById('ltext').select();s.textContent='Select all and copy'}};
+}).catch(e=>{document.getElementById('figs').textContent='The data didn’t load. Reload the page.'});
+}
+</script>
+</body></html>

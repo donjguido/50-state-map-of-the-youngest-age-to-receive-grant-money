@@ -1,0 +1,18 @@
+{
+ "state": "Minnesota", "abbr": "MN",
+ "age_of_majority": {"age": 18, "note": "“Minor” means an individual under the age of 18; “Adult” means 18 or older; “Legal age” or “full age” means 18 or older.", "cite": "Minn. Stat. § 645.451, subds. 2, 3, 6", "url": "https://www.revisor.mn.gov/statutes/cite/645.451", "confidence": "high"},
+ "contracts": {"note": "Common-law rule: minors’ contracts voidable by the minor (necessaries excepted); no general statutory modification verified this session.", "cite": "Common law (not verified)", "url": null, "confidence": "low"},
+ "contract_exceptions": [],
+ "bank_account": {"note": "A deposit in a minor’s name “shall be held for the exclusive right and benefit of the minor,” “shall be paid to the minor,” and “the minor’s receipt, check, or acquittance in any form shall be a sufficient release,” until a conservator/guardian files a certificate of appointment. No age floor.", "cite": "Minn. Stat. § 48.30", "url": "https://www.revisor.mn.gov/statutes/?id=48.30", "confidence": "high"},
+ "utma": {"enacted": true, "termination_age_default": 21, "termination_range": "21 for transfers under §§ 527.24–527.27 (UTMA defines “Minor” as under 21 notwithstanding other law); property transferred under §§ 527.26–527.27 before May 17, 2020 terminates at 18 (§ 527.42).", "cite": "Minn. Stat. §§ 527.21, 527.40, 527.42", "url": "https://www.revisor.mn.gov/statutes/cite/527/full", "confidence": "high"},
+ "emancipation": {"statute": false, "min_age": null, "note": "Per Legislative Reference Library: “The Minnesota Statutes do not provide either the grounds or a procedure for emancipation”; case law recognizes emancipation by legal marriage or parental consent (marriage under 18 now prohibited since 2020).", "cite": "MN LRL Issue Guide: Legal Age in Minnesota", "url": "https://www.lrl.mn.gov/guides/legalage.aspx", "confidence": "medium"},
+ "nonprofit_directors": {"min_age": 18, "note": "“One or more adult natural persons may act as incorporators of a corporation by filing articles of incorporation for the corporation with the secretary of state.” (“Adult” = 18+ under § 645.451.) Director age rule (§ 317A.201 etc.) not read.", "cite": "Minn. Stat. § 317A.105", "url": "https://www.revisor.mn.gov/statutes/2025/cite/317A.105", "confidence": "high"},
+ "llc": {"note": "No age rule for LLC members/organizers verified (ch. 322C not read); minors’ voidability applies to the operating agreement.", "cite": "Minn. Stat. ch. 322C (not verified)", "url": null, "confidence": "low"},
+ "amendable": [
+  {"cite": "Minn. Stat. § 317A.105", "url": "https://www.revisor.mn.gov/statutes/2025/cite/317A.105", "proposal": "Replace “adult natural persons” with “natural persons 16 years of age or older” (or allow a minor incorporator alongside an adult)."},
+  {"cite": "Minn. Stat. § 645.451", "url": "https://www.revisor.mn.gov/statutes/cite/645.451", "proposal": "Enact a companion section: a minor 14+ may not disaffirm a written grant/prize/fellowship agreement for the minor’s own research or creative project."},
+  {"cite": "No emancipation statute", "url": "https://www.lrl.mn.gov/guides/legalage.aspx", "proposal": "Enact a statutory limited emancipation procedure (age 16) for managing project funds."}
+ ],
+ "notes": "UTMA custodianship runs to 21 (one of the stricter versions — defines minor as under 21 notwithstanding other law). No emancipation statute; incorporators must be adults.",
+ "welcome_points": "Lukewarm: a teen can bank and withdraw prize money in their own name, but cannot incorporate a nonprofit, has no statutory emancipation, and UTMA money is held to 21."
+}

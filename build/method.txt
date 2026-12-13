@@ -1,0 +1,22 @@
+How to read this workbook
+No US state sets a minimum age for receiving a grant. Any young person, at any age, can be paid through a parent or a UTMA custodian. What varies by state is how young someone can receive and control the money themselves, and sign an agreement that binds them.
+“Youngest age to sign a grant agreement they cannot undo” is the lowest age at which a state gives a minor an available legal route to a binding agreement: age of majority, an 18-to-contract statute, court emancipation or removal of disabilities (including for one specific act), or a statute that bars undoing business-purpose contracts. Emancipation is a heavy route (court petition, often self-support), so treat 16 as a legal floor, not a practical one.
+“Any age” means the route exists with no age floor in the section read: a court order for a specific act (IN, KS, MS, OK, TN) or a business-purpose statute (GA with parent permission, LA). Courts may still refuse.
+
+Welcome score (0–100, rescaled from raw points)
+• Binding-agreement route: business statute at any age 30; court order at any age 28; 14 → 25; 16 → 20; 17 → 12; 18 → 5.
+• Own bank account by statute: any age 15; medium confidence 10; GA 16+ 12; only with an adult on the account 3.
+• UTMA hands over: at 18 → 10; at 21 → 5; later → 3.
+• Nonprofit: no age floor for directors or incorporators 15; incorporators must be 18+ 10; directors 18+ with a youth exception (FL, NY) 6; PA advisory-only 2; directors 18+ 0.
+• Bonuses: ME scientific/literary capacity at 16 (+5); SD contracts at 16+ undone only by returning the money (+5); VA minor trader rule (+3); IA business-as-adult rule (+3); statute barring disaffirmance of obligations made under express statutory authority, so one new statute would make youth grant agreements binding (ID, MT, ND, OK, SD; +3); existing court-approval regime for minors’ creative or athletic contracts that could be extended to grants (CA, FL, IL, KS, NC, NY, TX; +3).
+• Penalty: majority at 19 (−2) or 21 (−5).
+The weights are judgment calls. Change them and the middle of the ranking moves; the top and bottom are stable.
+
+Sources and confidence
+Research was done on Dec 13, 2026 by reading state code pages (official legislature sites first, then law.justia.com, FindLaw, LII or similar statute pages). Every link in the Table is a page that was opened and read. “high” = statute text read; “medium” = partial text, an official guide, or a section not fully confirmed; “low” = not verified (link left blank). Overall confidence is the lowest of the five main fields.
+Known gaps: LLC rules were not researched (low everywhere; the general point is that minors can usually hold LLC interests but can undo the operating agreement). Contract-exception lists are incomplete for WI, WV, WY. CA nonprofit director rule, MS nonprofit act, DC bank statute and WY bank statute were not verified. LA UTMA age 22 and MS UTMA age 18 come from the text read but are unusual: verify before relying on them. Statutes change; check currency.
+
+Not mapped (same in every state, or outside state law)
+Funder policy and payment platforms (many require 18+ in their terms), school-board policy, FERPA, and state child-labor law (a grant for one’s own project is usually not employment, but a stipend for work directed by the funder could be). See Federal overlays for tax, private-foundation and COPPA rules.
+
+This is research for a hackathon submission, not legal advice for any particular grant.

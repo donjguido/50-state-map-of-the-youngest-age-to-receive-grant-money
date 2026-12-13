@@ -1,0 +1,17 @@
+{
+ "state": "Michigan", "abbr": "MI",
+ "age_of_majority": {"age": 18, "note": "“a person who is at least 18 years of age on or after January 1, 1972, is an adult of legal age for all purposes whatsoever” with the legal capacity formerly acquired at 21.", "cite": "MCL 722.52", "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-722-52.pdf", "confidence": "high"},
+ "contracts": {"note": "Common-law rule: minors’ contracts voidable at the minor’s election (necessaries excepted); no general statutory modification verified this session. Court-emancipated minors gain contract capacity under MCL 722.4e (not read).", "cite": "Common law (not verified); MCL 722.4e (not read)", "url": null, "confidence": "low"},
+ "contract_exceptions": [],
+ "bank_account": {"note": "Deposits by or for a minor are “held for the exclusive right and benefit of such minor,” and “the receipt or acquittance of such minor shall be a valid and sufficient release and discharge” for the bank or trust company. No age floor.", "cite": "MCL 487.701", "url": "https://legislature.mi.gov/documents/mcl/pdf/MCL-487-701.pdf", "confidence": "high"},
+ "utma": {"enacted": true, "termination_age_default": 18, "termination_range": "18 for gift/will/trust/fiduciary transfers (§§ 8–11); transferor/instrument may delay to a specified age after 18 but “not … later than the minor’s twenty-first birthday” (MCL 554.547).", "cite": "MCL 554.546; 554.547", "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-554-546.pdf", "confidence": "high"},
+ "emancipation": {"statute": true, "min_age": 16, "note": "By operation of law (e.g., reaching 18, active military duty, valid emancipation elsewhere) or by court order on a minor’s petition in circuit court family division (MCL 722.4, 722.4a). Court must find the minor at least 16 (MCL 722.4c per SCAO checklist).", "cite": "MCL 722.4; 722.4a; 722.4c", "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-722-4.pdf", "confidence": "medium"},
+ "nonprofit_directors": {"min_age": null, "note": "“One or more persons may be the incorporators of a corporation” — no age stated. Director qualification section not read.", "cite": "MCL 450.2201", "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-450-2201.pdf", "confidence": "medium"},
+ "llc": {"note": "No age rule for LLC members/organizers verified (MCL 450.4101 et seq. not read); voidability applies to an operating agreement signed by a minor.", "cite": "MCL 450.4101 et seq. (not verified)", "url": null, "confidence": "low"},
+ "amendable": [
+  {"cite": "MCL 722.52", "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-722-52.pdf", "proposal": "Add: a minor 14+ has capacity for, and may not disaffirm, a written grant/prize/fellowship agreement for the minor’s own research, educational or creative project."},
+  {"cite": "MCL 722.4", "url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-722-4.pdf", "proposal": "Create a limited emancipation order at 15+ confined to receiving and managing project funds and signing related contracts."}
+ ],
+ "notes": "Full statutory emancipation scheme (MCL 722.1–722.6) with a 16 floor; strong minor-deposit statute; no age stated for nonprofit incorporators; UTMA defaults to 18 (max 21).",
+ "welcome_points": "Fairly welcoming: teens can hold accounts and give binding receipts, may be nonprofit incorporators with no stated age floor, UTMA can end at 18, and court emancipation is available at 16."
+}

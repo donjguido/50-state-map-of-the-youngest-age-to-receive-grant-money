@@ -1,0 +1,21 @@
+{
+ "state": "Idaho", "abbr": "ID",
+ "age_of_majority": {"age": 18, "note": "“Minors are:” persons under eighteen; a person who has been married may make contracts, mortgages, deeds and conveyances and sue or be sued on them.", "cite": "Idaho Code § 32-101", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH1/SECT32-101", "confidence": "high"},
+ "contracts": {"note": "Codified rule: except as in §§ 32-104 (necessaries) and 32-105, “the contract of a minor” may be disaffirmed by the minor “before his majority or within a reasonable time afterwards,” or by heirs/personal representatives if the minor dies in that period.", "cite": "Idaho Code § 32-103", "url": "https://law.justia.com/codes/idaho/title-32/chapter-1/section-32-103/", "confidence": "high"},
+ "contract_exceptions": [
+  {"what": "General rule: “A minor can not disaffirm an obligation otherwise valid, entered into by him under the express authority or direction of a statute” — any statute expressly authorizing a youth grant/prize agreement would automatically make it binding", "min_age": null, "cite": "Idaho Code § 32-105", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH1/SECT32-105", "confidence": "high"},
+  {"what": "Contracts for necessaries (section title seen; text not read)", "min_age": null, "cite": "Idaho Code § 32-104", "url": null, "confidence": "low"},
+  {"what": "Married persons under 18 may contract, convey and sue/be sued", "min_age": null, "cite": "Idaho Code § 32-101", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH1/SECT32-101", "confidence": "high"}
+ ],
+ "bank_account": {"note": "“Account of person under disability”: if a minor becomes a depositor in his own name, the bank may pay on the minor’s check, order or endorsement as for any depositor, and payments are valid. Credit unions: “Shares, deposits or thrift club accounts may be issued in the name of a minor” (§ 26-2125). No age floor.", "cite": "Idaho Code §§ 26-714, 26-2125", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title26/T26CH7/SECT26-714/", "confidence": "high"},
+ "utma": {"enacted": true, "termination_age_default": 21, "termination_range": "Gift/will transfers (§§ 68-804, -805) end at 21; transfers under §§ 68-806, -807 end at 18. No extension option seen.", "cite": "Idaho Code § 68-820", "url": "https://codes.findlaw.com/id/title-68-trusts-and-fiduciaries/id-st-sect-68-820/", "confidence": "high"},
+ "emancipation": {"statute": false, "min_age": null, "note": "No general court-petition emancipation statute located (not verified by exhaustive search). Marriage confers contract capacity under § 32-101; common-law emancipation otherwise.", "cite": "Idaho Code § 32-101", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH1/SECT32-101", "confidence": "medium"},
+ "nonprofit_directors": {"min_age": null, "note": "“All directors must be individuals.” No age requirement; articles/bylaws may add qualifications.", "cite": "Idaho Code § 30-30-602", "url": "https://law.justia.com/codes/idaho/2019/title-30/chapter-30/part-6/section-30-30-602/", "confidence": "high"},
+ "llc": {"note": "No age rule for LLC members/organizers located; not verified. Operating agreement disaffirmable under § 32-103 unless statutorily authorized.", "cite": "Idaho Code Title 30, ch. 25", "url": null, "confidence": "low"},
+ "amendable": [
+  {"cite": "Idaho Code § 32-105", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH1/SECT32-105", "proposal": "Enact a one-line statute expressly authorizing minors 14+ to enter grant, fellowship and prize agreements for their own projects; § 32-105 would then bar disaffirmance automatically."},
+  {"cite": "Idaho Code Title 32, ch. 1", "url": "https://law.justia.com/codes/idaho/title-32/chapter-1/", "proposal": "Adopt a court-petition emancipation statute for minors 16+."}
+ ],
+ "notes": "Distinctive: § 32-105 already makes any statute-authorized obligation non-disaffirmable — the simplest amendment path of these states. No emancipation statute. UTMA ends at 21 with no extension.",
+ "welcome_points": "Moderately welcoming: no-floor minor deposits and no nonprofit director age bar, plus an easy legislative lever (§ 32-105), but no emancipation route."
+}

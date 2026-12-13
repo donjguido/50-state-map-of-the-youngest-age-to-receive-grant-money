@@ -1,0 +1,20 @@
+{
+ "state": "Arkansas", "abbr": "AR",
+ "age_of_majority": {"age": 18, "note": "“All persons of the age of eighteen (18) years shall be considered to have reached the age of majority and be of full age for all purposes. Until the age of eighteen (18) years is attained, they shall be considered minors.”", "cite": "Ark. Code Ann. § 9-25-101", "url": "https://codes.findlaw.com/ar/title-9-family-law/ar-code-sect-9-25-101/", "confidence": "high"},
+ "contracts": {"note": "Common-law voidability of minors’ contracts (disaffirmable; necessaries excepted). No general ratification or age-misrepresentation statute was read.", "cite": "common law", "url": null, "confidence": "low"},
+ "contract_exceptions": [
+  {"what": "Minor 16+ authorized by circuit court (removal of disability): “Every act done by a person so authorized shall have the same force and effect in law and equity” as an adult’s — covers contracts by inference", "min_age": 16, "cite": "Ark. Code Ann. § 9-26-104", "url": "https://codes.findlaw.com/ar/title-9-family-law/ar-code-sect-9-26-104/", "confidence": "high"},
+  {"what": "Minor’s receipt/check for a bank deposit is binding (see bank_account)", "min_age": null, "cite": "Ark. Code Ann. § 23-47-202", "url": "https://codes.findlaw.com/ar/title-23-public-utilities-and-regulated-industries/ar-code-sect-23-47-202/", "confidence": "high"}
+ ],
+ "bank_account": {"note": "“When any deposit is made in any bank by a minor,” the bank may pay the minor, and the minor’s receipt or check is binding. No age floor.", "cite": "Ark. Code Ann. § 23-47-202", "url": "https://codes.findlaw.com/ar/title-23-public-utilities-and-regulated-industries/ar-code-sect-23-47-202/", "confidence": "high"},
+ "utma": {"enacted": true, "termination_age_default": 21, "termination_range": "21 for gifts/wills/trusts (§§ 9-26-204, -205); transferor may designate an age “after eighteen (18) years and before twenty-one (21) years”; 18 for fiduciary/obligor transfers (§§ 9-26-206, -207)", "cite": "Ark. Code Ann. § 9-26-220", "url": "https://codes.findlaw.com/ar/title-9-family-law/ar-code-sect-9-26-220/", "confidence": "high"},
+ "emancipation": {"statute": true, "min_age": 16, "note": "Circuit court of the county of residence may remove disabilities of a resident who has “reached his or her sixteenth birthday”; acts then have adult force. No live-apart or self-support test stated in the text read. Nonresident minors may be relieved as to Arkansas real estate only.", "cite": "Ark. Code Ann. § 9-26-104", "url": "https://codes.findlaw.com/ar/title-9-family-law/ar-code-sect-9-26-104/", "confidence": "high"},
+ "nonprofit_directors": {"min_age": null, "note": "“All directors must be individuals.” Articles or bylaws may prescribe other qualifications; no statutory age requirement.", "cite": "Ark. Code Ann. § 4-33-802", "url": "https://codes.findlaw.com/ar/title-4-business-and-commercial-law/ar-code-sect-4-33-802/", "confidence": "high"},
+ "llc": {"note": "No age rule for LLC members/organizers located (Small Business Entity Tax Pass Through Act, Ark. Code tit. 4, ch. 32, not read); minors’ contract voidability would apply. Not verified.", "cite": "Ark. Code Ann. tit. 4, ch. 32 (not read)", "url": null, "confidence": "low"},
+ "amendable": [
+  {"cite": "Ark. Code Ann. § 9-26-104", "url": "https://codes.findlaw.com/ar/title-9-family-law/ar-code-sect-9-26-104/", "proposal": "Lower the age for limited-purpose removal of disabilities to 14 for the purpose of contracting for and managing grant, prize, or research-project funds."},
+  {"cite": "Ark. Code Ann. § 9-25-101", "url": "https://codes.findlaw.com/ar/title-9-family-law/ar-code-sect-9-25-101/", "proposal": "Add an exception making grant and prize agreements entered by minors 16+ non-disaffirmable."}
+ ],
+ "notes": "Arkansas’s removal-of-disabilities statute is unusually simple: residence plus age 16, decided by the circuit court, with no explicit financial self-support or living-apart requirement in the text read.",
+ "welcome_points": "Welcoming: any-age bank deposits with binding minor receipts, no director age bar, and a simple court route at 16 to adult legal capacity."
+}
