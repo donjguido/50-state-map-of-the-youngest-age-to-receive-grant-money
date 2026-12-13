@@ -17,6 +17,18 @@ No state bars paying a minor through a parent or a UTMA custodian. The law is no
 
 This is research, not legal advice. Statutes change; check currency before relying on any row.
 
+## Call for legal reviewers
+
+I built this map quickly from statute text, and it needs people who read law to check it. If you’re a lawyer, a law student, a law librarian or anyone at home in state codes, your help would make it trustworthy.
+
+Ways to help:
+
+- **Check a state you know:** compare its file in `research/` with the statutes it links, and say what’s wrong, missing or out of date.
+- **Fill a known gap:** start with the gaps listed under “Method and confidence”, or any field rated “medium” or “low”.
+- **Flag what I missed:** a court-approval route, an emancipation rule, a banking rule or a recent amendment that changes a state’s youngest age.
+
+To send a correction, [open a legal review issue](https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=legal-review.md), or open a pull request that edits the state’s JSON file. Please include the statute or case, its pinpoint, and a link to the page you read.
+
 ## Repository layout
 
 | Path | What it is |
