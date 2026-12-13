@@ -11,6 +11,10 @@ A 50-state map (plus DC) of the youngest age at which a young person can sign a 
 
 The headline: a young person can sign a binding grant agreement at any age in 7 states, from 14 with court approval in California, at 16 in 24 states, at 17 in Wyoming and only at 18 in the other 18. Idaho, Montana, North Dakota, Oklahoma and South Dakota could make youth grant agreements binding with a one-line statute.
 
+## What the changes could unlock
+
+A rough estimate, not a forecast: if every state let 14- to 17-year-olds sign their own project grant agreements with a parent’s consent, about $5.3 million a year more might reach them, with a range of $180,000 to $85 million. Only the population figures (Census Bureau, July 1, 2024) are measured; the share of young people with fundable projects, the share funded, the average grant and the share of the shortfall caused by state law are assumptions, set out on the map page and in `build/unlock.py`. State law is probably a smaller lever than funders’ own age rules.
+
 ## The caveat that matters most
 
 No state bars paying a minor through a parent or a UTMA custodian. The law is not a hard blocker. What varies is how young someone can receive and control the money themselves, and sign an agreement they can’t undo. Funder terms, payment platforms and school-board policy often require 18+ regardless of state law.
@@ -40,6 +44,7 @@ Each state shows a “Verified by a human” mark once a person has checked its 
 | `docs/` | The map page (`index.html`), the data it reads, `verified.json`, which records which states a person has confirmed, and `legislators.json`, the committee chairs and their official contact details. Static: no build step, no server code. |
 | `research/` | One JSON file per jurisdiction with the statute text summarized, citations, links and a confidence rating, plus `SPEC.md`, the research brief each file follows. |
 | `build/derive.py` | Turns `research/*.json` into `build/rows.json`: the youngest binding age, routes and the welcome score. |
+| `build/unlock.py` | Builds `docs/unlock.json`, the rough per-state estimate of money a law change could unlock. |
 | `build/xlsx.py` | Builds the workbook from `rows.json`, `federal.json` and `method.txt`. Needs `openpyxl`. |
 | `build/method.txt` | How to read the data, the scoring weights, confidence levels and known gaps. |
 | `Youth-grant-age-map-50-states.xlsx` | The workbook with a state drop-down, the full table, federal overlays and method. |

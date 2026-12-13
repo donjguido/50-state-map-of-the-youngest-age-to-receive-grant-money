@@ -70,7 +70,7 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <h1>Any child can be paid a grant through a parent. Only some states let a teenager sign for it.</h1>
 <p class="lede">No US state sets a minimum age for receiving grant money. What differs is how young someone can hold the money and sign an agreement that binds them. This map shows that age for all 50 states and DC, the laws behind it, and the changes that would lower it.</p>
 <div class="cta" role="region" aria-label="Help check this map"><p><b>Know state law?</b> This map was built quickly from statute text and needs lawyers, law students and law librarians to check it.</p><a class="btn" href="#review">Help verify a state</a><a class="btn alt" href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/issues/new?template=confirm-state.md">Confirm a state on GitHub</a></div>
-<nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
+<nav class="nav"><a href="#map">Map</a><a href="#charts">Charts</a><a href="#ranking">Ranking</a><a href="#letter">Letter to a legislator</a><a href="#unlock">What it could unlock</a><a href="#federal">Federal rules</a><a href="#method">Method</a></nav>
 <div class="figs" id="figs"></div>
 
 <section id="map" style="border:0;padding-top:10px">
@@ -116,12 +116,28 @@ textarea{width:100%;min-height:420px;line-height:1.5}
 <label>Your town or city<input id="lcity" placeholder="Your town"></label>
 <label>You are writing as<select id="lrole"><option value="resident">a resident</option><option value="parent">a parent</option><option value="teacher">a teacher or coach</option><option value="student">a student</option><option value="funder">someone who funds young people’s projects</option></select></label>
 </div>
+<label class="cmp"><input type="checkbox" id="lmon"><span>Add a rough estimate of the money these changes could bring young people in the state</span></label>
 <label class="cmp"><input type="checkbox" id="lcmp"><span>Add how many other states already do what I’m asking, with examples</span></label>
 <div class="checks" id="asks"></div>
 </div>
 <div><textarea id="ltext" aria-label="Letter text"></textarea>
 <div class="pick" style="margin-top:10px"><button id="copy" type="button">Copy letter</button><a class="btn alt" id="lmail" hidden>Open in email</a><span id="copied" class="note"></span></div></div>
 </div>
+</section>
+
+<section id="unlock">
+<h2>How much money could these changes unlock?</h2>
+<p>A rough estimate, not a forecast. If every state let 14- to 17-year-olds sign their own project grant agreements with a parent’s consent, the extra money reaching them each year might be around <b id="unc"></b>, with a plausible range of <span id="unr"></span>.</p>
+<p class="note">Only the population figures are measured. Everything else is an assumption, shown here so you can disagree with it. The range is wide because nobody tracks how much youth grant money is held back by state law rather than by funders’ own rules.</p>
+<div class="scroll"><table><thead><tr><th>Step</th><th>Low</th><th>Central</th><th>High</th><th>Basis</th></tr></thead><tbody>
+<tr><td>Young people aged 14 to 17</td><td colspan="3">about 16 million (four-eighteenths of each state’s under-18 population)</td><td><a href="https://files.hawaii.gov/dbedt/census/popestimate/2024/state-pop/SCPRC-EST2024-18+POP.pdf">Census Bureau, July 1, 2024</a></td></tr>
+<tr><td>Share doing a project a funder could back</td><td>0.5%</td><td>1%</td><td>2%</td><td>Assumption. FIRST Robotics Competition alone had 2,936 US teams and about 25 students a team in 2025, roughly 0.45% of this age group (<a href="https://firstinspires.org/sites/default/files/pressroom_pdfs/FIRST-FRC25-SeasonFacts.pdf">FIRST season facts</a>).</td></tr>
+<tr><td>Share of those who would win a grant</td><td>5%</td><td>10%</td><td>20%</td><td>Assumption</td></tr>
+<tr><td>Average grant</td><td>$500</td><td>$1,500</td><td>$3,000</td><td>Assumption: project grants of a few hundred to a few thousand dollars</td></tr>
+<tr><td>Share of the shortfall caused by state law, not funders’ own rules</td><td>10%</td><td>25%</td><td>50%</td><td>Assumption. Payment platforms and funder terms often require 18 whatever state law says.</td></tr>
+<tr><td>Already partly open</td><td colspan="3">counted at half where a court can approve an agreement below 16 (CA, IN, KS, MS, OK, TN), a quarter where a business statute already binds minors (GA, LA)</td><td>This map’s data</td></tr>
+</tbody></table></div>
+<p class="note">The honest reading: state law is probably a smaller lever than funders’ own age rules. The case for these changes is that they are cheap, remove a reason funders give for saying no, and cost the state nothing. The figure for each state is in its profile, and the letter can include it. The calculation is in <a href="https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money/blob/main/build/unlock.py">build/unlock.py</a>.</p>
 </section>
 
 <section id="federal">
@@ -160,7 +176,9 @@ const badge=c=>c?`<span class="badge ${esc(c)}">${esc(c)}</span>`:'';
 const POS={AK:[0,0],ME:[11,0],VT:[10,1],NH:[11,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],IL:[6,2],WI:[7,2],MI:[8,2],NY:[9,2],RI:[10,2],MA:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IN:[6,3],OH:[7,3],PA:[8,3],NJ:[9,3],CT:[10,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
 const COL={'Any age':'var(--c0)','14':'var(--c14)','16':'var(--c16)','17':'var(--c17)','18':'var(--c18)'};
 const ORDER=['Any age','14','16','17','18'];
-let D=[],BY={},cur='CA',V={states:{}},L={states:{}};
+let D=[],BY={},cur='CA',V={states:{}},L={states:{}},U={states:{}};
+const money=n=>{if(!n)return '$0';const p=Math.pow(10,Math.max(0,Math.floor(Math.log10(n))-1));return '$'+(Math.round(n/p)*p).toLocaleString('en-US')};
+const uline=a=>{const u=U.states[a];return u?`Rough estimate of extra project funding a year if the law changed: ${money(u.central)} (range ${money(u.low)} to ${money(u.high)})`:''};
 const POP=['CA','TX','FL','NY','PA','IL','OH','GA','NC','MI','NJ','VA','WA','AZ','TN','MA','IN','MD','MO','WI','CO','MN','SC','AL','LA','KY','OR','OK','CT','UT','IA','NV','AR','MS','KS','NM','NE','ID','WV','HI','NH','ME','MT','RI','DE','SD','ND','AK','VT','WY'];
 const plainList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 const REPO='https://github.com/donjguido/50-state-map-of-the-youngest-age-to-receive-grant-money';
@@ -184,7 +202,7 @@ function show(a,scroll){
   document.querySelectorAll('.t').forEach(t=>t.classList.toggle('sel',t.dataset.a===a));
   const exc=d.EXC.length?`<h3>Contracts a minor can’t undo</h3><ul>${d.EXC.map(e=>`<li>${esc(e.what)} ${badge(e.confidence)}<br><span class="src">${esc(e.cite)} · ${link(e.url,'source')}</span></li>`).join('')}</ul>`:'';
   const amd=d.AMD.length?`<h3>Laws that could be changed</h3><ul>${d.AMD.map(x=>`<li>${esc(x.p)}<br><span class="src">${esc(x.cite)} · ${link(x.url,'current text')}</span></li>`).join('')}</ul>`:'';
-  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p><p style="margin:6px 0">${vline(d)}</p>
+  document.getElementById('prof').innerHTML=`<div class="big">${esc(d.s)}</div><p class="note" style="margin:0">Rank ${d.rank} of 51 · welcome score ${d.score} · overall confidence ${badge(d.conf)}</p>${U.states[d.a]?`<p class="note" style="margin:4px 0">${esc(uline(d.a))}. <a href="#unlock">How this is estimated</a></p>`:''}<p style="margin:6px 0">${vline(d)}</p>
   <dl class="kv"><dt>Through a parent or custodian</dt><dd>Any age</dd><dt>Signs a binding agreement</dt><dd>${esc(d.bind)}</dd><dt>Own bank account</dt><dd>${esc(d.bank)}</dd><dt>UTMA money handed over at</dt><dd>${esc(d.utma)}</dd><dt>Nonprofit director</dt><dd>${esc(d.npd)}</dd><dt>Nonprofit incorporator</dt><dd>${esc(d.npi)}</dd><dt>Age of majority</dt><dd>${esc(d.aom)}</dd></dl>
   <p style="margin:6px 0"><b>How:</b> ${esc(d.route)}</p><p class="note">${esc(d.view)}</p>
   <details><summary>Laws and sources</summary>${field('Age of majority',d.AOM)}${field('Contracts',d.CON)}${exc}${field('Bank accounts',d.BANK)}${field('UTMA custodianship',d.UTMA)}${field('Emancipation',d.EMA,d.EMA.statute?(d.EMA.min!=null?'From age '+d.EMA.min:'No age floor stated'):'No statute found')}${field('Nonprofit boards',d.NP)}${d.notes?`<h3>Also notable</h3><p>${esc(d.notes)}</p>`:''}</details>
@@ -275,6 +293,7 @@ function letter(){
   const roles={resident:'a resident of',parent:'a parent in',teacher:'a teacher and coach in',student:'a student in',funder:'someone who funds young people’s projects, writing about'};
   const checked=[...document.querySelectorAll('#asks input:checked')],picked=checked.map(i=>i.dataset.t);
   const cmp=document.getElementById('lcmp').checked?compare(d,checked.map(i=>i.dataset.id)):[];
+  const uu=U.states[d.a],mon=document.getElementById('lmon').checked&&uu?`A rough estimate from the youth grant age map (https://donjguido.github.io/50-state-map-of-the-youngest-age-to-receive-grant-money/docs/#unlock) puts the extra project funding these changes could bring young people in ${d.s} at about ${money(uu.central)} a year, though the range is wide. The larger benefit is removing a reason funders give for turning teenagers away.`:'';
   const now=d.bind==='18'?`a person under 18 can receive a grant only through a parent or a custodian, and any agreement they sign for it can be undone because of their age.`:d.bind==='Any age'?`a young person can be bound to a grant agreement only through a court order or a narrow statutory exception (${d.route}). Most funders will not go through that process, so in practice they require applicants to be 18.`:`a person under 18 can sign a binding grant agreement only after going to court, through emancipation or a similar order, from age ${d.bind}. Most funders will not ask a teenager to do that, so in practice they require applicants to be 18.`;
   const t=`Dear ${who},
 
@@ -284,7 +303,7 @@ Science fairs and robotics competitions such as FIRST already show that teenager
 
 Specifically, I ask you to:
 ${picked.length?picked.map((p,i)=>`${i+1}. ${p}`).join('\n'):'1. [Choose at least one ask]'}
-${cmp.length?`\n${d.s} would not be alone. ${cmp.join(' ')}\n`:''}
+${cmp.length?`\n${d.s} would not be alone. ${cmp.join(' ')}\n`:''}${mon?`\n${mon}\n`:''}
 These changes would keep parents involved. A parent or guardian would still consent in writing, the money would go to an account in the young person’s own name, and the rule would cover only educational, research and creative projects.
 
 I would be glad to share the research behind this letter. Thank you for your time and for your work for ${city}.
@@ -297,7 +316,8 @@ ${city}, ${d.s}`;
   if(r&&r.email){m.href=`mailto:${r.email}?subject=${encodeURIComponent('Grant and prize money for young people’s projects in '+d.s)}&body=${encodeURIComponent(t)}`;m.hidden=false}else{m.hidden=true;m.removeAttribute('href')}
 }
 function fed(F){document.getElementById('fed').innerHTML=F.map(f=>`<details><summary>${esc(f.rule)}</summary><p>${esc(f.text)}</p><p class="src">${link(f.url,'read the source')}</p></details>`).join('')}
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json()),fetch('verified.json').then(r=>r.json()).catch(()=>({states:{}})),fetch('legislators.json').then(r=>r.json()).catch(()=>({states:{}}))]).then(([d,f,v,l])=>{
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>r.json()),fetch('verified.json').then(r=>r.json()).catch(()=>({states:{}})),fetch('legislators.json').then(r=>r.json()).catch(()=>({states:{}})),fetch('unlock.json').then(r=>r.json()).catch(()=>({states:{}}))]).then(([d,f,v,l,u])=>{
+  U=u&&u.states?u:{states:{}};if(U.national){document.getElementById('unc').textContent=money(U.national.central);document.getElementById('unr').textContent=`${money(U.national.low)} to ${money(U.national.high)}`}
   L=l&&l.states?l:{states:{}};
   V=v&&v.states?v:{states:{}};D=d;D.forEach(x=>BY[x.a]=x);
   const opts=[...D].sort((a,b)=>a.s.localeCompare(b.s)).map(x=>`<option value="${x.a}">${esc(x.s)}</option>`).join('');
@@ -307,7 +327,7 @@ Promise.all([fetch('data.json').then(r=>r.json()),fetch('federal.json').then(r=>
   document.getElementById('sel').onchange=e=>show(e.target.value);
   document.getElementById('lsel').value='CA';asks();fillTo();
   document.getElementById('lsel').onchange=()=>{asks();fillTo()};
-  document.getElementById('lto').onchange=pickTo;document.getElementById('lcmp').onchange=letter;
+  document.getElementById('lto').onchange=pickTo;document.getElementById('lcmp').onchange=letter;document.getElementById('lmon').onchange=letter;
   document.getElementById('lname').addEventListener('input',e=>delete e.target.dataset.auto);
   document.getElementById('asks').onchange=letter;
   ['lname','lme','lcity','lrole'].forEach(id=>document.getElementById(id).oninput=letter);
